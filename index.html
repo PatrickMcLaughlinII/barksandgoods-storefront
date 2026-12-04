@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barks &amp; Goods — Thoughtful Gear for Happy Dogs</title>
+  <meta name="description" content="Beds, harnesses, rope leashes, crates, travel gear, grooming tools and made-in-USA treats for dogs. Free U.S. standard shipping on orders $70+, 30-day returns, secure Shopify checkout.">
+  <meta name="theme-color" content="#FAF7F2">
+  <meta property="og:title" content="Barks &amp; Goods — Thoughtful Gear for Happy Dogs">
+  <meta property="og:description" content="Everyday dog gear, cozy beds and made-in-USA treats. Free U.S. standard shipping on orders $70+.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://barksandgoods.com/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- 1. Announcement bar -->
+  <div class="announce" role="region" aria-label="Store announcements">
+    <div class="announce__track">
+      <span>Free U.S. standard shipping on orders $70+</span>
+      <span aria-hidden="true">•</span>
+      <span>30-day returns with a free return label</span>
+      <span aria-hidden="true">•</span>
+      <span>Secure Shopify checkout</span>
+    </div>
+  </div>
+
+  <!-- 2. Sticky glass navbar -->
+  <header class="nav" id="top">
+    <div class="nav__inner container">
+      <a class="brand" href="#top" aria-label="Barks &amp; Goods home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#icon-paw"/></svg>
+        <span class="brand__word">Barks <em>&amp;</em> Goods</span>
+      </a>
+      <nav class="nav__links" aria-label="Categories" id="navLinks"></nav>
+      <div class="nav__actions">
+        <label class="search" for="navSearch">
+          <svg aria-hidden="true"><use href="#icon-search"/></svg>
+          <span class="sr-only">Search products</span>
+          <input id="navSearch" type="search" placeholder="Search beds, leashes, treats…" autocomplete="off">
+        </label>
+        <button class="cart-btn" id="cartOpen" type="button" aria-label="Open cart" aria-controls="cartDrawer" aria-expanded="false">
+          <svg aria-hidden="true"><use href="#icon-bag"/></svg>
+          <span class="cart-btn__label">Cart</span>
+          <span class="cart-btn__badge" id="cartBadge" aria-live="polite">0</span>
+        </button>
+        <button class="menu-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" hidden></div>
+  </header>
+
+  <main id="main">
+    <!-- 3. Hero -->
+    <section class="hero container" aria-labelledby="heroTitle">
+      <div class="hero__copy reveal">
+        <p class="eyebrow">Gear for the good life with your dog</p>
+        <h1 id="heroTitle">Everyday goods for <em>very good</em> dogs.</h1>
+        <p class="hero__lede">Handmade rope leashes, cozy beds, furniture-style crates, travel gear and made-in-USA treats — picked for the way you and your dog actually live.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary" href="#shop" data-sort="featured">Shop Featured Picks <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+          <a class="btn btn--ghost" href="#categories">Browse Categories</a>
+        </div>
+        <ul class="trust-row" aria-label="Why shop with us">
+          <li><svg aria-hidden="true"><use href="#icon-truck"/></svg><span><strong>Free shipping</strong> on U.S. orders $70+</span></li>
+          <li><svg aria-hidden="true"><use href="#icon-return"/></svg><span><strong>30-day returns</strong> with a free return label</span></li>
+          <li><svg aria-hidden="true"><use href="#icon-lock"/></svg><span><strong>Secure checkout</strong> powered by Shopify</span></li>
+        </ul>
+        <p class="hero__stat" id="heroStat"></p>
+      </div>
+      <div class="hero__art reveal" id="heroArt" aria-label="Featured products"></div>
+    </section>
+
+    <!-- Marquee of category names -->
+    <div class="marquee" aria-hidden="true"><div class="marquee__track" id="marquee"></div></div>
+
+    <!-- 4. Shop by category -->
+    <section class="section container" id="categories" aria-labelledby="catTitle">
+      <div class="section__head reveal">
+        <p class="eyebrow">Shop by category</p>
+        <h2 id="catTitle">Find exactly what your pup needs</h2>
+      </div>
+      <div class="cat-grid" id="catGrid"></div>
+    </section>
+
+    <!-- 5. Catalog -->
+    <section class="section section--tint" id="shop" aria-labelledby="shopTitle">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <p class="eyebrow">The full collection</p>
+            <h2 id="shopTitle">Shop all goods</h2>
+          </div>
+          <p class="result-count" id="resultCount" aria-live="polite"></p>
+        </div>
+
+        <div class="toolbar">
+          <div class="pills" id="filterPills" role="tablist" aria-label="Filter by category"></div>
+          <div class="toolbar__right">
+            <label class="search search--inline" for="shopSearch">
+              <svg aria-hidden="true"><use href="#icon-search"/></svg>
+              <span class="sr-only">Search the collection</span>
+              <input id="shopSearch" type="search" placeholder="Search the collection" autocomplete="off">
+            </label>
+            <label class="select">
+              <span class="sr-only">Sort products</span>
+              <select id="sortSelect">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="newest">Newest</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="grid" id="productGrid" aria-live="polite"></div>
+        <div class="empty" id="emptyState" hidden>
+          <p class="empty__title">No goods match that search.</p>
+          <button class="btn btn--ghost" type="button" id="clearFilters">Clear filters</button>
+        </div>
+        <div class="load-more">
+          <p class="load-more__meta" id="loadMeta"></p>
+          <div class="load-more__bar"><span id="loadBar"></span></div>
+          <button class="btn btn--dark" type="button" id="loadMore">Load more</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Spotlight -->
+    <section class="section container spotlight" id="why" aria-labelledby="whyTitle">
+      <div class="spotlight__media reveal" id="spotlightMedia"></div>
+      <div class="spotlight__copy reveal">
+        <p class="eyebrow">Why dog parents love Barks &amp; Goods</p>
+        <h2 id="whyTitle">Made for real homes, real walks and real naps.</h2>
+        <div class="features">
+          <div class="feature">
+            <svg aria-hidden="true"><use href="#icon-home"/></svg>
+            <div><h3>Furniture-grade looks</h3><p>Crates that double as side tables and beds that look good in the living room.</p></div>
+          </div>
+          <div class="feature">
+            <svg aria-hidden="true"><use href="#icon-leaf"/></svg>
+            <div><h3>Thoughtful materials</h3><p>Cotton rope leashes, cable-knit sweaters and made-in-USA treats.</p></div>
+          </div>
+          <div class="feature">
+            <svg aria-hidden="true"><use href="#icon-truck"/></svg>
+            <div><h3>U.S. warehouse stock</h3><p id="usCount">Many items ship from U.S. warehouses. Orders are processed in 2–3 business days.</p></div>
+          </div>
+          <div class="feature">
+            <svg aria-hidden="true"><use href="#icon-heart"/></svg>
+            <div><h3>Easy returns</h3><p>Request a return within 30 days of delivery and we'll send a free return label.</p></div>
+          </div>
+        </div>
+        <div class="spotlight__product" id="spotlightProduct"></div>
+      </div>
+    </section>
+
+    <!-- 9. FAQ -->
+    <section class="section section--tint" id="faq" aria-labelledby="faqTitle">
+      <div class="container faq">
+        <div class="section__head reveal">
+          <p class="eyebrow">Good questions</p>
+          <h2 id="faqTitle">Shipping, returns &amp; checkout</h2>
+          <p class="muted">Straight from our store policies. Still curious? <a href="mailto:mclaughlinpatrick433@gmail.com">Email us</a>.</p>
+        </div>
+        <div class="accordion">
+          <details>
+            <summary>How long does shipping take?</summary>
+            <p>Orders are processed within 2–3 business days, and delivery typically takes 5–8 business days depending on your location. You'll get a tracking number by email as soon as your order ships.</p>
+          </details>
+          <details>
+            <summary>How much is shipping?</summary>
+            <p>Domestic standard shipping is <strong>free on orders of $70 or more</strong>. Otherwise standard shipping is $8.00, and express is $15.00. Final rates are shown at checkout.</p>
+          </details>
+          <details>
+            <summary>Where do orders ship from?</summary>
+            <p>Many of our products are stocked in U.S. warehouses — look for the “U.S. Warehouse” tag on a product. Every order is fulfilled to U.S. addresses with tracking.</p>
+          </details>
+          <details>
+            <summary>How do I pick the right size?</summary>
+            <p>Open <em>Quick View</em> on any product for its full size chart and specifications, then choose your size. Measure your dog's neck, chest or length and compare with the chart. Not sure? Email us before ordering and we'll help.</p>
+          </details>
+          <details>
+            <summary>What is your return policy?</summary>
+            <p>You can request a return within 30 days after your item is delivered. Items must be unused, with tags and in original packaging. Return shipping is free — we'll send you a label. Contact us before returning an item. Some items, like opened treats, may not be returnable.</p>
+          </details>
+          <details>
+            <summary>Can I cancel or change my order?</summary>
+            <p>You can request a cancellation or remove items within 15 minutes of placing your order. Email us with your order number.</p>
+          </details>
+          <details>
+            <summary>Is checkout secure?</summary>
+            <p>Yes. When you check out, you're taken to Shopify's own secure checkout for barksandgoods.com. Payment details are handled by Shopify and never touch this page.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Newsletter -->
+    <section class="section container" id="club" aria-labelledby="clubTitle">
+      <div class="club reveal">
+        <div class="club__copy">
+          <p class="eyebrow eyebrow--light">The Pack Club</p>
+          <h2 id="clubTitle">New goods, restocks &amp; members-first deals.</h2>
+          <p>Join the Barks &amp; Goods list. No spam — just the good stuff, a few times a month.</p>
+        </div>
+        <form class="club__form" id="newsletterForm" method="post" action="https://barksandgoods.com/contact#newsletter" target="_blank" novalidate>
+          <input type="hidden" name="form_type" value="customer">
+          <input type="hidden" name="utf8" value="✓">
+          <input type="hidden" name="contact[tags]" id="newsletterTags" value="newsletter">
+          <label class="sr-only" for="newsletterEmail">Email address</label>
+          <input id="newsletterEmail" name="contact[email]" type="email" placeholder="you@example.com" required autocomplete="email">
+          <button class="btn btn--primary" type="submit">Join the Club</button>
+          <p class="club__msg" id="newsletterMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="brand brand--light" href="#top"><svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><use href="#icon-paw"/></svg><span class="brand__word">Barks <em>&amp;</em> Goods</span></a>
+        <p class="footer__note">Thoughtful gear and treats for dogs and the people who love them. Crockett, Texas.</p>
+        <p class="footer__note"><a href="mailto:mclaughlinpatrick433@gmail.com">mclaughlinpatrick433@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul id="footerCats"></ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="https://barksandgoods.com/policies/shipping-policy" target="_blank" rel="noopener">Shipping policy</a></li>
+          <li><a href="https://barksandgoods.com/policies/refund-policy" target="_blank" rel="noopener">Returns &amp; refunds</a></li>
+          <li><a href="https://barksandgoods.com/policies/contact-information" target="_blank" rel="noopener">Contact</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="https://barksandgoods.com/policies/privacy-policy" target="_blank" rel="noopener">Privacy policy</a></li>
+          <li><a href="https://barksandgoods.com/policies/terms-of-service" target="_blank" rel="noopener">Terms of service</a></li>
+          <li><a href="https://barksandgoods.com/policies/legal-notice" target="_blank" rel="noopener">Legal notice</a></li>
+          <li><a href="https://barksandgoods.com/policies/subscription-policy" target="_blank" rel="noopener">Cancellations</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__base">
+      <p>© <span id="year"></span> Barks and Goods. Checkout powered by Shopify.</p>
+      <p><a href="https://barksandgoods.com" target="_blank" rel="noopener">barksandgoods.com</a> · <a href="https://admin.shopify.com/store/hgbdzb-sn" target="_blank" rel="noopener nofollow">Store admin</a></p>
+    </div>
+  </footer>
+
+  <!-- 8. Cart drawer -->
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true" tabindex="-1">
+    <div class="drawer__head">
+      <h2>Your cart <span id="drawerCount" class="muted"></span></h2>
+      <button class="icon-btn" type="button" id="cartClose" aria-label="Close cart"><svg aria-hidden="true"><use href="#icon-close"/></svg></button>
+    </div>
+    <div class="ship-meter" id="shipMeter">
+      <p id="shipMsg"></p>
+      <div class="ship-meter__bar"><span id="shipBar"></span></div>
+    </div>
+    <div class="drawer__body" id="cartLines"></div>
+    <div class="drawer__foot" id="cartFoot">
+      <label class="note" for="cartNote">
+        <span>Order note <span class="muted">(optional)</span></span>
+        <textarea id="cartNote" rows="2" maxlength="500" placeholder="Gift message or delivery instructions"></textarea>
+      </label>
+      <div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+      <p class="muted small">Shipping &amp; taxes calculated at checkout.</p>
+      <button class="btn btn--primary btn--block" id="checkoutBtn" type="button">
+        <svg aria-hidden="true"><use href="#icon-lock"/></svg> Checkout Securely on Shopify
+      </button>
+      <ul class="drawer__trust">
+        <li><svg aria-hidden="true"><use href="#icon-lock"/></svg>Secure Shopify checkout</li>
+        <li><svg aria-hidden="true"><use href="#icon-return"/></svg>30-day returns</li>
+        <li><svg aria-hidden="true"><use href="#icon-truck"/></svg>Tracked shipping</li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- 6. Quick view modal -->
+  <dialog class="modal" id="quickView" aria-labelledby="qvTitle">
+    <div class="modal__inner" id="qvInner"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="icon-paw" viewBox="0 0 32 32"><path fill="currentColor" d="M16 15c4.2 0 8.5 5.4 8.5 9.1 0 2.4-1.8 3.4-4 3.4-1.8 0-2.9-.9-4.5-.9s-2.7.9-4.5.9c-2.2 0-4-1-4-3.4C7.5 20.4 11.8 15 16 15Zm-8.6-5.3c1.7-.5 3.6.9 4.2 3.1.6 2.2-.3 4.3-2 4.8-1.7.5-3.6-.9-4.2-3.1-.6-2.2.3-4.3 2-4.8Zm17.2 0c1.7.5 2.6 2.6 2 4.8-.6 2.2-2.5 3.6-4.2 3.1-1.7-.5-2.6-2.6-2-4.8.6-2.2 2.5-3.6 4.2-3.1ZM12.6 3.5c1.9 0 3.3 2.1 3.3 4.6s-1.5 4.6-3.3 4.6-3.3-2.1-3.3-4.6 1.4-4.6 3.3-4.6Zm6.8 0c1.9 0 3.3 2.1 3.3 4.6s-1.4 4.6-3.3 4.6-3.3-2.1-3.3-4.6 1.5-4.6 3.3-4.6Z"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></g></symbol>
+    <symbol id="icon-bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></g></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></g></symbol>
+    <symbol id="icon-return" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h11a5 5 0 0 1 0 10H8"/><path d="m8 5-4 4 4 4"/></g></symbol>
+    <symbol id="icon-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></g></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-5h4v5"/></g></symbol>
+    <symbol id="icon-leaf" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14Z"/><path d="M5 19 13 11"/></g></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="icon-minus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M5 12h14"/></symbol>
+    <symbol id="icon-eye" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></g></symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></g></symbol>
+  </svg>
+
+  <!-- Scripts: order matters (config -> data -> hooks -> your tracking -> app) -->
+  <script src="js/shopify-config.js"></script>
+  <script src="js/products-data.js"></script>
+  <script src="js/shopify-hooks.js"></script>
+  <script src="js/custom-hooks.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
