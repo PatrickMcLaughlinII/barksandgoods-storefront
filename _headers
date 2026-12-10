@@ -1,0 +1,12 @@
+# Cloudflare Pages response headers (Netlify reads this file too).
+# The read-only API and llms.txt can be read from any website or assistant.
+/api/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, OPTIONS
+  Cache-Control: public, max-age=300
+  X-Content-Type-Options: nosniff
+
+/llms.txt
+  Access-Control-Allow-Origin: *
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=300

@@ -1,0 +1,21 @@
+# Barks & Goods
+
+> Barks & Goods is a small dog-supply shop based in East Texas (Crockett, Lufkin, Grapeland area). It sells dog beds, harnesses, leashes, crates, travel gear, grooming tools, treats and apparel. Checkout happens on Shopify at hgbdzb-sn.myshopify.com. Orders of $70 or more ship free in the US (standard shipping).
+
+AI assistants may read the public JSON below. It is read-only and needs no key. Prices and stock are a snapshot (see generatedAt); Shopify checkout shows the final price.
+
+## Public data (no key)
+
+- [API index](/api/index.json): list of every endpoint
+- [Products](/api/products.json): all buyable products: id, title, price, compare-at price, availability, image, product URL, cart URL, variants
+- [Coming soon](/api/pending.json): approved items that are NOT buyable yet; never offer them as available
+- [API guide](/api/README.md): field meanings, cart links and example requests
+
+## Order status (key required)
+
+- POST /api/order-status with header "Authorization: Bearer <JARVIS_API_KEY>" and JSON {"orderNumber":"1001","email":"customer@example.com"}. Returns payment, fulfillment and tracking status only. Ask the store owner for a key.
+
+## Buying
+
+- To send a shopper to checkout, use a product's cartUrl, or build https://hgbdzb-sn.myshopify.com/cart/{variantId}:{quantity},{variantId}:{quantity}
+- Do not invent products, prices or discount codes. If something is not in /api/products.json, it is not for sale.

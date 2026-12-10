@@ -198,3 +198,32 @@ your host's settings.
 
 Built on Shopify Storefront API **2026-10**. All GraphQL in `js/shopify-hooks.js` has been validated against that
 version's schema.
+
+---
+
+## 9. Jarvis and other AI assistants (read-only API)
+
+The site publishes plain JSON files that any assistant can read, with no key:
+
+- `/api/products.json`: every buyable product with price, sale price, stock, photo, product link and a ready cart link
+- `/api/pending.json`: approved "coming soon" items (not buyable)
+- `/api/index.json` and `/llms.txt`: where to start
+
+Order status (`/api/order-status`) needs a private key, because it reads real orders. It runs as a Cloudflare Pages
+Function (`functions/api/order-status.js`) and returns only payment, shipping and tracking status. Full guide with
+examples: [api/README.md](api/README.md).
+
+> For the order-status function to run on Cloudflare Pages, deploy by **connecting this GitHub repo** (Workers & Pages > Create > Pages > Connect to Git; framework preset None, build command empty, output directory `/`). Drag-and-drop uploads don't include Functions. Then add `JARVIS_API_KEY` and the Shopify credentials under Settings > Variables and Secrets.
+
+**After every catalog refresh, run `node tools/build_api.mjs`** so the JSON files match (`refresh-catalog.bat` does it for you).
+
+## 10. Dropshipping tools (CJ Dropshipping)
+
+`tools/dropship/` has helpers to find CJ pet products with cost, shipping and a suggested price, to line up approved
+ones as "pending Shopify listing", and a backup script that prepares CJ orders from paid Shopify orders (dry run by default).
+Read [tools/dropship/README.md](tools/dropship/README.md).
+
+**Secrets** (CJ API key, Shopify Admin token, Jarvis key) go in a `.env` file (copy `.env.example`) or in Cloudflare's
+settings. `.env` is gitignored. Never put them in `js/`, because everything in `js/` is public.
+
+**Tests:** `node --test "tests/*.test.mjs"`
