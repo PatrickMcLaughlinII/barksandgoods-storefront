@@ -32,13 +32,17 @@ Webpage-barksandgoods/
 ├── start-preview.bat       Double-click to preview on Windows
 ├── README.md               This guide
 ├── css/
-│   └── styles.css          All the styling (colors, fonts, layout)
+│   ├── styles.css          All the styling (colors, fonts, layout)
+│   └── extras.css          Styling for the store extras
 ├── js/
 │   ├── shopify-config.js   ⭐ YOUR SETTINGS: token, free-shipping amount, featured products
 │   ├── products-data.js    Your real catalog snapshot (auto-generated, don't hand-edit)
 │   ├── shopify-hooks.js    Cart, checkout and Shopify API engine
 │   ├── custom-hooks.js     Optional place for your own tracking code
+│   ├── storefront-extras.js Shipping bar, reviews, signup popup, Message-us button, GA4
 │   └── app.js              Draws the page and wires up every button
+├── data/
+│   └── reviews.json        Your product reviews (starts empty)
 ├── assets/
 │   └── favicon.svg         Browser-tab icon
 └── tools/
@@ -125,6 +129,28 @@ Every event also fires as a browser event (`barksandgoods:add_to_cart`, and so o
 | See hook events in the browser console  | `debug: true`            |
 
 A product's *handle* is the last part of its URL: `barksandgoods.com/products/`**`rope-leash-natural`**.
+
+---
+
+## 5b. Store extras (built into this site, no apps needed)
+
+Shopify theme apps (chat bubbles, shipping bars, review widgets, signup popups) can't run on a site that isn't
+hosted by Shopify, so these are built right into the page in `js/storefront-extras.js` and `css/extras.css`.
+All of their settings are in `js/shopify-config.js`.
+
+| Feature | What it does | Where its data comes from | You need to |
+|---|---|---|---|
+| Free-shipping bar | A strip under the menu and a meter in the cart: "You're $X away from free U.S. standard shipping" | `freeShippingThreshold` (70), copied from your Shopify shipping rates (General profile, Domestic Standard free at $70+) | Change the number if you change the rate in Shopify |
+| Reviews | "Customer reviews" in every Quick View, stars on product cards once a product has reviews | `data/reviews.json` (starts empty, so it says "Be the first to review"). "Write a review" opens an email to you | Paste real reviews into `data/reviews.json` (instructions are inside the file) |
+| Signup popup | Shows once per visitor after 25 seconds, never again once closed or after they sign up | Sends the email to Shopify's own signup form, like the Pack Club form. Subscribers appear in Shopify admin > Customers with email marketing on | Nothing. Turn it off with `newsletterPopup.enabled: false` |
+| "Questions? Message us" | Button in the bottom-right corner that opens quick answers (copied from the FAQ on this page), a message form and an email link | The form sends to your Shopify store's Contact form, which emails you. The email link uses `contact.email` | Nothing |
+| Google Analytics 4 | Loads GA4 and sends shopping events | `googleAnalyticsId` | **Placeholder:** paste your ID ("G-...") to turn it on |
+
+Tips:
+- To see the popup again while testing, add `?popup` to the address (for example `http://localhost:8080/index.html?popup`).
+- Reviews only load when the site runs from a web server (the live site or `start-preview.bat`). If you just
+  double-click `index.html`, every product shows "Be the first to review".
+- Shopify may show a quick "I'm not a robot" check in the new tab when someone signs up or sends a message.
 
 ---
 

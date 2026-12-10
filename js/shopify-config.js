@@ -25,8 +25,10 @@ window.BNG_CONFIG = Object.freeze({
   /** Storefront API version (Shopify releases a new one every quarter). */
   storefrontApiVersion: "2026-10",
 
-  /** Shown in the cart's progress bar. Matches your Shopify shipping
-   *  policy: Domestic Standard is free on orders of $70.00 or more. */
+  /** Free-shipping progress bars (top strip + cart). Read from your Shopify
+   *  shipping settings: General profile > Domestic > Standard is $0.00 when
+   *  the order is $70.00 or more (otherwise $8.00). If you change that rate
+   *  in Shopify, change this number too. Set to 0 to hide the bars. */
   freeShippingThreshold: 70,
 
   /** Currency/locale used to format prices. */
@@ -69,6 +71,36 @@ window.BNG_CONFIG = Object.freeze({
   /** Newsletter: posts to Shopify's built-in customer signup form
    *  (shows up in Shopify admin > Customers, tagged "newsletter"). */
   newsletter: { enabled: true, tags: "newsletter,custom-storefront" },
+
+  /** Pop-up signup box. Shows once per visitor after a short delay, and
+   *  never again once it's closed or they sign up. Uses the same Shopify
+   *  signup as the newsletter above. enabled: false turns it off. */
+  newsletterPopup: {
+    enabled: true,
+    delaySeconds: 25,
+    title: "Join the pack",
+    text: "New goods, restocks and members-first deals, a few times a month. No spam."
+  },
+
+  /** "Questions? Message us" button (bottom-right corner).
+   *  email: the store's contact email (an "email us" link, and where
+   *  "Write a review" emails go). shopifyContactForm: true sends the
+   *  message form to your Shopify store's own Contact form, which emails
+   *  you just like the Contact page on your Shopify site. */
+  contact: {
+    widget: true,
+    email: "mclaughlinpatrick433@gmail.com",
+    shopifyContactForm: true
+  },
+
+  /** Reviews in Quick View (and stars on product cards). They come from
+   *  data/reviews.json, which you edit. It starts empty, so every product
+   *  says "Be the first to review". */
+  reviews: { enabled: true, source: "data/reviews.json" },
+
+  /** Google Analytics 4. PLACEHOLDER: off until you paste your
+   *  Measurement ID, e.g. "G-ABC123XYZ9" (GA4 > Admin > Data streams). */
+  googleAnalyticsId: "",
 
   /** Print hook events to the browser console (handy while testing). */
   debug: false
