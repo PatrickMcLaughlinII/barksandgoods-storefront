@@ -1,0 +1,55 @@
+# Barks & Goods custom checkout: settings for LOCAL testing.
+# 1. Copy this file and name the copy  .dev.vars  (same folder). .dev.vars is in .gitignore, so it never goes to GitHub.
+# 2. Fill in what you have. Anything left blank simply stays switched off.
+# 3. For the LIVE site, put the same names in Cloudflare instead (see CHECKOUT-SETUP.md, step 9).
+# Never put real values in THIS file (.dev.vars.example); it is committed.
+
+# ---- Admin page (admin.html) ----
+# A long random password for the admin page. At least 16 characters; 40+ is better.
+ADMIN_TOKEN=change-me-to-a-long-random-string
+
+# Public address of the site (used in Stripe return links and alert emails). Local testing: http://localhost:8788
+SITE_URL=http://localhost:8788
+
+# ---- Which payment choices to show (comma list, in this order). Remove one to hide it. ----
+PAYMENT_METHODS=stripe,venmo,cashapp,paypal,bank
+
+# ---- Card payments (Stripe) ----
+STRIPE_SECRET_KEY=sk_test_REPLACE_ME
+STRIPE_WEBHOOK_SECRET=whsec_REPLACE_ME
+
+# ---- Venmo / Cash App / PayPal: your handle only, no @ or $ ----
+VENMO_USERNAME=YOUR-VENMO-HANDLE
+CASHAPP_CASHTAG=YOUR-CASHTAG
+PAYPAL_ME_HANDLE=YOUR-PAYPAL-HANDLE
+
+# ---- Bank transfer (shown only to a customer who placed a bank-transfer order) ----
+BANK_ACCOUNT_NAME=YOUR ACCOUNT NAME
+BANK_NAME=YOUR BANK NAME
+BANK_ROUTING_NUMBER=000000000
+BANK_ACCOUNT_NUMBER=0000000000
+BANK_ACCOUNT_TYPE=Checking
+
+# ---- CJ Dropshipping ----
+CJ_API_KEY=
+# true = never send anything to CJ (just log what would be sent). Automatically true when CJ_API_KEY is empty.
+CJ_DRY_RUN=true
+# true = pay CJ automatically from your CJ balance. false = CJ order waits for you to pay it in the CJ dashboard.
+CJ_AUTO_PAY=false
+# true = send Venmo/Cash App/PayPal/bank orders to CJ BEFORE you've confirmed the money arrived (risky, see CHECKOUT-SETUP.md)
+SEND_UNPAID_TO_CJ=false
+# Optional: a fixed CJ shipping method name (otherwise the cheapest CJ quote is used), and the warehouse country.
+CJ_LOGISTIC_NAME=
+CJ_FROM_COUNTRY=US
+
+# ---- Order alerts ----
+# Email through Resend (https://resend.com). Off until RESEND_API_KEY is set.
+RESEND_API_KEY=
+ALERT_EMAIL_TO=pmclaughlin729@gmail.com
+ALERT_EMAIL_FROM=Barks and Goods <onboarding@resend.dev>
+# Webhook: POST the order as JSON to any URL (for example your assistant). Off until ALERT_WEBHOOK_URL is set.
+ALERT_WEBHOOK_URL=
+ALERT_WEBHOOK_SECRET=
+
+# ---- Jarvis (existing order-status API for assistants) ----
+JARVIS_API_KEY=

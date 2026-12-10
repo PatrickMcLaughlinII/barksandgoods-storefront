@@ -49,5 +49,8 @@ test("pending items are never buyable and carry no cost data", () => {
 test("static docs exist", () => {
   for (const f of ["llms.txt", "api/README.md", "_headers", "_routes.json", ".env.example"]) assert.ok(fs.existsSync(path.join(ROOT, f)), f);
   const routes = JSON.parse(fs.readFileSync(path.join(ROOT, "_routes.json"), "utf8"));
-  assert.deepEqual(routes.include, ["/api/order-status"]);
+  // Functions run only for these paths; the read-only JSON API stays plain static files.
+  assert.ok(routes.include.includes("/api/order-status"));
+  assert.ok(routes.include.includes("/api/orders"));
+  assert.ok(!routes.include.some((r) => r === "/api/*" || r === "/*"), "static API files must not go through Functions");
 });

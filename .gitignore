@@ -8,3 +8,11 @@ Thumbs.db
 !.env.example
 tools/dropship/work/
 .wrangler/
+
+# Custom checkout: local secrets and customer data (never commit)
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.cj-api-key.txt
+.admin-token.txt
+logs/

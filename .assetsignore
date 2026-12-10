@@ -1,0 +1,10 @@
+# Files that must never be uploaded as part of the website.
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+.cj-api-key.txt
+.admin-token.txt
+logs/
+.wrangler/
+node_modules/
