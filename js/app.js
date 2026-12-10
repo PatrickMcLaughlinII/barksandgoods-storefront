@@ -324,7 +324,7 @@
             <button type="button" data-qvqty="1" aria-label="Increase quantity">${icon("plus")}</button>
           </div>
           <button class="btn btn--primary" type="button" data-qv-add ${canBuy ? "" : "disabled"}>${canBuy ? `${icon("bag")} Add to Cart` : v ? "Sold out" : "Unavailable"}</button>
-          <button class="btn btn--sage" type="button" data-qv-buy ${canBuy ? "" : "disabled"}>${icon("lock")} Buy Now with Shopify</button>
+          <button class="btn btn--sage" type="button" data-qv-buy ${canBuy ? "" : "disabled"}>${icon("lock")} ${CONFIG.checkoutMode === "custom" ? "Buy Now" : "Buy Now with Shopify"}</button>
         </div>
         <div class="qv-perks">
           <span>${icon("truck")} Free U.S. standard shipping on orders $70+</span>
@@ -463,13 +463,17 @@
   });
   $("#cartNote").addEventListener("input", debounce((e) => Shop.setNote(e.target.value), 300));
 
+  if (CONFIG.checkoutMode === "custom") {
+    // Custom checkout: say "Checkout Securely" instead of "on Shopify".
+    $("#checkoutBtn").innerHTML = '<svg aria-hidden="true"><use href="#icon-lock"/></svg> Checkout Securely';
+  }
   $("#checkoutBtn").addEventListener("click", async (e) => {
     const btn = e.currentTarget;
     const cart = Shop.getCart();
     if (cart.lines.some((l) => !l.available)) { toast("Please remove sold-out items first."); return; }
     Shop.setNote($("#cartNote").value);
     const html = btn.innerHTML;
-    btn.disabled = true; btn.textContent = "Opening secure Shopify checkout…";
+    btn.disabled = true; btn.textContent = CONFIG.checkoutMode === "custom" ? "Opening checkout…" : "Opening secure Shopify checkout…";
     try { await Shop.checkout(); }
     catch (err) { toast(esc(err.message)); btn.disabled = false; btn.innerHTML = html; }
     // Re-enable if the shopper comes back with the Back button.

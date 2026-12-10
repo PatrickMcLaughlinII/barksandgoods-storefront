@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orders admin — Barks &amp; Goods</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body class="co-body">
+  <header class="co-top"><div class="container co-top__in">
+    <span class="co-brand">Barks <em>&amp;</em> Goods &middot; Orders</span>
+    <button class="btn btn--ghost" id="adLogout" type="button" hidden>Sign out</button>
+  </div></header>
+  <main class="co-main"><div class="container">
+    <section class="co-card" id="adLogin">
+      <h2>Sign in</h2>
+      <p class="co-small">Paste your admin token (ADMIN_TOKEN). It stays in this browser tab only.</p>
+      <form id="adLoginForm" class="ad-bar"><input type="password" id="adToken" placeholder="Admin token" autocomplete="off" style="min-width:320px"><button class="btn btn--primary" type="submit">Sign in</button></form>
+      <div id="adLoginMsg"></div>
+    </section>
+    <div id="adApp" hidden>
+      <div id="adStatus" class="co-small" style="margin-bottom:10px"></div>
+      <div class="ad-bar">
+        <label>Show <select id="adFilter">
+          <option value="">All orders</option><option value="awaiting_payment" selected>Awaiting payment</option><option value="paid">Paid</option>
+          <option value="sent_to_supplier">Sent to supplier</option><option value="shipped">Shipped</option><option value="delivered">Delivered</option>
+          <option value="pending_payment">Card, not finished</option><option value="cancelled">Cancelled</option></select></label>
+        <button class="btn btn--ghost" id="adRefresh" type="button">Refresh</button>
+        <button class="btn btn--ghost" id="adSync" type="button">Sync tracking</button>
+        <button class="btn btn--ghost" id="adCsv" type="button">Download order log (CSV)</button>
+      </div>
+      <div id="adMsg" role="status"></div>
+      <section class="co-card" style="overflow:auto"><table class="ad-table"><thead><tr><th>Order</th><th>Placed</th><th>Customer</th><th>Pay</th><th>Total</th><th>Status</th><th>CJ</th><th></th></tr></thead><tbody id="adRows"></tbody></table></section>
+      <section class="co-card" id="adDetail" hidden></section>
+    </div>
+  </div></main>
+  <script src="js/admin.js"><\/script>
+</body>
+</html>

@@ -415,10 +415,15 @@
    * 6. Checkout + Buy Now
    * ================================================================ */
   function go(url) { window.location.assign(url); }
+  const customCheckout = () => CONFIG.checkoutMode === "custom";
 
   async function checkout() {
     const cart = getCart();
     if (!cart.lines.length) throw new Error("Your cart is empty");
+    if (customCheckout()) {
+      emit("checkout_start", { ...analyticsPayload(cart.lines), mode: "custom" });
+      return go("checkout.html");
+    }
     emit("checkout_start", { ...analyticsPayload(cart.lines), mode: hasToken() ? "storefront-api" : "permalink" });
     if (hasToken()) {
       try {
@@ -437,6 +442,10 @@
     const line = lineView({ variantId, quantity: clampQty(quantity) });
     if (!line) throw new Error("That product is no longer available");
     if (!line.available) throw new Error("That option is sold out");
+    if (customCheckout()) {
+      emit("checkout_start", { ...analyticsPayload([line]), mode: "custom", buyNow: true });
+      return go("checkout.html?buy=" + encodeURIComponent(variantId) + ":" + line.quantity);
+    }
     emit("checkout_start", { ...analyticsPayload([line]), mode: hasToken() ? "storefront-api" : "permalink", buyNow: true });
     if (hasToken()) {
       try {
@@ -458,7 +467,7 @@
   window.BarksAndGoodsHooks = Hooks;
   window.BarksAndGoodsShop = Object.freeze({
     config: CONFIG,
-    mode: () => (hasToken() ? "storefront-api" : "permalink"),
+    mode: () => (customCheckout() ? "custom" : hasToken() ? "storefront-api" : "permalink"),
     // catalog
     products, categories: CATALOG.categories || [], catalogGeneratedAt: CATALOG.generatedAt,
     getProduct: (handle) => byHandle.get(handle) || null,

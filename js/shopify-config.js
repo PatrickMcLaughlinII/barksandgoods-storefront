@@ -35,6 +35,14 @@ window.BNG_CONFIG = Object.freeze({
   currency: "USD",
   locale: "en-US",
 
+  /** CHECKOUT MODE
+   *  "custom":  the Checkout button opens this site's own checkout page (checkout.html) with
+   *             Card (Stripe), Venmo, Cash App, PayPal and Bank transfer. Needs the Cloudflare
+   *             Functions + database (see CHECKOUT-SETUP.md).
+   *  "shopify": the original behavior: checkout on your Shopify store (cart permalinks).
+   *  Switch back to "shopify" any time; nothing else needs changing. */
+  checkoutMode: "custom",
+
   /** Referral code attached to cart-permalink checkouts. Shows up as a
    *  referral code in the order's Conversion summary in Shopify admin. */
   checkoutRef: "custom_storefront",

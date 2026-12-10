@@ -1,0 +1,69 @@
+/* Checkout, thank-you, order-status and admin pages. Uses the colors from css/styles.css. */
+.co-body { background: var(--canvas); color: var(--ink); font-family: var(--sans); min-height: 100vh; }
+.co-top { background: #fff; border-bottom: 1px solid var(--line); }
+.co-top__in { display: flex; align-items: center; justify-content: space-between; min-height: 64px; }
+.co-brand { font-family: var(--serif); font-size: 24px; font-weight: 700; color: var(--ink); text-decoration: none; }
+.co-brand em { color: var(--terracotta); font-style: normal; }
+.co-secure { color: var(--sage); font-weight: 600; font-size: 14px; }
+.co-main { padding: 32px 0 64px; }
+.co-main h1 { font-family: var(--serif); font-size: clamp(28px, 4vw, 40px); margin: 0 0 20px; }
+.co-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+@media (max-width: 860px) { .co-grid { grid-template-columns: 1fr; } .co-summary { order: -1; } }
+.co-card { background: #fff; border: 1px solid var(--line); border-radius: var(--r); padding: 22px; box-shadow: var(--shadow-sm); margin-bottom: 20px; }
+.co-card h2 { font-family: var(--serif); font-size: 21px; margin: 0 0 14px; }
+.co-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.co-row--3 { grid-template-columns: 2fr 1fr 1fr; }
+@media (max-width: 560px) { .co-row, .co-row--3 { grid-template-columns: 1fr; } }
+.co-field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 12px; font-size: 14px; font-weight: 600; }
+.co-field input, .co-field select, .co-field textarea { font: inherit; font-weight: 400; padding: 11px 12px; border: 1px solid var(--line); border-radius: var(--r-sm); background: #fff; color: var(--ink); }
+.co-field input:focus, .co-field select:focus, .co-field textarea:focus { outline: 2px solid var(--sage); outline-offset: 1px; border-color: var(--sage); }
+.co-field .co-hint { font-weight: 400; color: var(--muted); font-size: 12px; }
+.co-invalid { border-color: #b00020 !important; }
+.co-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.co-pay { display: grid; gap: 10px; }
+.co-opt { display: flex; gap: 12px; align-items: flex-start; border: 2px solid var(--line); border-radius: var(--r-sm); padding: 14px; cursor: pointer; background: #fff; transition: border-color .15s, background .15s; }
+.co-opt:hover { border-color: var(--sage); }
+.co-opt input { margin-top: 3px; accent-color: var(--sage); width: 18px; height: 18px; flex: none; }
+.co-opt:has(input:checked) { border-color: var(--sage); background: var(--sage-lt); }
+.co-opt__label { font-weight: 700; display: block; }
+.co-opt__blurb { color: var(--ink-2); font-size: 13px; display: block; margin-top: 2px; }
+.co-ship { display: grid; gap: 8px; }
+.co-lines { list-style: none; margin: 0; padding: 0; }
+.co-line { display: grid; grid-template-columns: 56px 1fr auto; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.co-line img { width: 56px; height: 56px; object-fit: cover; border-radius: 8px; background: var(--canvas-2); }
+.co-line__t { font-weight: 600; font-size: 14px; }
+.co-line__v { color: var(--muted); font-size: 13px; }
+.co-totals { margin-top: 12px; font-size: 15px; }
+.co-totals div { display: flex; justify-content: space-between; padding: 4px 0; }
+.co-totals .co-grand { font-weight: 700; font-size: 19px; border-top: 1px solid var(--line); margin-top: 6px; padding-top: 10px; }
+.co-msg { padding: 12px 14px; border-radius: var(--r-sm); margin: 12px 0; font-size: 14px; }
+.co-msg--err { background: #fde8ea; color: #8a0016; }
+.co-msg--ok { background: var(--sage-lt); color: #1f4a3b; }
+.co-msg--warn { background: #fff4d6; color: #6b4c00; }
+.co-place { width: 100%; font-size: 17px; padding: 16px; }
+.co-small { color: var(--muted); font-size: 13px; }
+.co-big { font-family: var(--serif); font-size: clamp(30px, 6vw, 44px); font-weight: 700; letter-spacing: .02em; margin: 6px 0; }
+.co-paybox { text-align: center; }
+.co-paybox .btn { margin: 8px 4px; }
+.co-qr { display: inline-block; background: #fff; padding: 10px; border: 1px solid var(--line); border-radius: 12px; margin: 10px auto; }
+.co-qr svg, .co-qr img { display: block; width: 220px; height: 220px; }
+.co-bank { width: 100%; border-collapse: collapse; text-align: left; }
+.co-bank th, .co-bank td { padding: 9px 6px; border-bottom: 1px solid var(--line); font-size: 15px; }
+.co-bank th { color: var(--ink-2); font-weight: 600; width: 45%; }
+.co-bank td { font-family: ui-monospace, Menlo, Consolas, monospace; }
+.co-steps { padding-left: 20px; line-height: 1.7; }
+.co-status { display: inline-block; padding: 4px 12px; border-radius: 999px; background: var(--sage-lt); color: var(--sage); font-weight: 700; font-size: 14px; }
+.co-status--awaiting_payment, .co-status--pending_payment { background: #fff4d6; color: #6b4c00; }
+.co-status--cancelled { background: #fde8ea; color: #8a0016; }
+.co-timeline { list-style: none; padding: 0; margin: 14px 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.co-timeline li { text-align: center; font-size: 12px; color: var(--muted); border-top: 4px solid var(--line); padding-top: 6px; }
+.co-timeline li.done { border-color: var(--sage); color: var(--ink); font-weight: 600; }
+/* admin */
+.ad-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.ad-table th, .ad-table td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.ad-table tr.ad-sel { background: var(--sage-lt); }
+.ad-table button { font: inherit; font-size: 13px; padding: 5px 10px; border-radius: 8px; border: 1px solid var(--line); background: #fff; cursor: pointer; margin: 2px; }
+.ad-table button:hover { border-color: var(--sage); }
+.ad-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+.ad-bar select, .ad-bar input { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; }
+.ad-pre { white-space: pre-wrap; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 12px; background: var(--canvas-2); padding: 10px; border-radius: 8px; max-height: 320px; overflow: auto; }

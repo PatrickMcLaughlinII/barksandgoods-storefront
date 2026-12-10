@@ -10,3 +10,12 @@
   Access-Control-Allow-Origin: *
   Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=300
+
+# Private / per-customer pages: keep them out of search engines and caches.
+/admin.html
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+/thank-you.html
+  X-Robots-Tag: noindex
+/checkout.html
+  X-Robots-Tag: noindex

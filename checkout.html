@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout — Barks &amp; Goods</title>
+  <meta name="theme-color" content="#FAF7F2">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body class="co-body">
+  <header class="co-top"><div class="container co-top__in">
+    <a class="co-brand" href="index.html">Barks <em>&amp;</em> Goods</a>
+    <span class="co-secure">&#128274; Secure checkout</span>
+  </div></header>
+
+  <main class="co-main" id="main"><div class="container">
+    <h1>Checkout</h1>
+    <div id="coNotice"></div>
+    <div class="co-grid">
+      <form id="coForm" novalidate>
+        <section class="co-card">
+          <h2>1. Contact</h2>
+          <label class="co-field">Email <input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+          <label class="co-field">Phone <span class="co-hint">Optional. Only used if the carrier needs it.</span><input name="phone" type="tel" autocomplete="tel" maxlength="30"></label>
+        </section>
+        <section class="co-card">
+          <h2>2. Shipping address</h2>
+          <label class="co-field">Full name <input name="name" autocomplete="name" required maxlength="100"></label>
+          <label class="co-field">Street address <input name="address1" autocomplete="address-line1" required maxlength="200"></label>
+          <label class="co-field">Apartment, suite, etc. <span class="co-hint">Optional</span><input name="address2" autocomplete="address-line2" maxlength="200"></label>
+          <div class="co-row co-row--3">
+            <label class="co-field">City <input name="city" autocomplete="address-level2" required maxlength="80"></label>
+            <label class="co-field">State <select name="state" autocomplete="address-level1" required id="coState"><option value="">Choose…</option></select></label>
+            <label class="co-field">ZIP code <input name="zip" autocomplete="postal-code" inputmode="numeric" required maxlength="10" pattern="\d{5}(-\d{4})?"></label>
+          </div>
+          <p class="co-small">We ship within the United States.</p>
+          <div class="co-trap" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+        </section>
+        <section class="co-card">
+          <h2>3. Shipping speed</h2>
+          <div class="co-ship" id="coShip"></div>
+        </section>
+        <section class="co-card">
+          <h2>4. How would you like to pay?</h2>
+          <div class="co-pay" id="coPay" role="radiogroup" aria-label="Payment method"><p class="co-small">Loading payment options…</p></div>
+          <label class="co-field" style="margin-top:14px">Order note <span class="co-hint">Optional</span><textarea name="note" rows="2" maxlength="500"></textarea></label>
+        </section>
+        <div id="coError" role="alert"></div>
+        <button class="btn btn--primary co-place" type="submit" id="coPlace">Place order</button>
+        <p class="co-small" style="text-align:center;margin-top:10px">Card payments open Stripe's secure page. For Venmo, Cash App, PayPal and bank transfer, we show you how to pay on the next page.</p>
+      </form>
+      <aside class="co-summary">
+        <section class="co-card">
+          <h2>Order summary</h2>
+          <ul class="co-lines" id="coLines"></ul>
+          <div class="co-totals" id="coTotals"></div>
+          <p class="co-small"><a href="index.html">&larr; Keep shopping / edit cart</a></p>
+        </section>
+      </aside>
+    </div>
+  </div></main>
+  <script src="js/shopify-config.js"><\/script>
+  <script src="js/products-data.js"><\/script>
+  <script src="js/shopify-hooks.js"><\/script>
+  <script src="js/checkout.js"><\/script>
+</body>
+</html>

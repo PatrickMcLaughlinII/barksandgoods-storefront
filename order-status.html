@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order status — Barks &amp; Goods</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FAF7F2">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body class="co-body">
+  <header class="co-top"><div class="container co-top__in">
+    <a class="co-brand" href="index.html">Barks <em>&amp;</em> Goods</a>
+    <a class="co-secure" href="order-status.html">Order status</a>
+  </div></header>
+
+  <main class="co-main" id="main"><div class="container" style="max-width:720px">
+    <h1>Check your order</h1>
+    <section class="co-card">
+      <form id="osForm" novalidate>
+        <label class="co-field">Order number <span class="co-hint">Starts with BG-, for example BG-10001. It's on your thank-you page.</span><input name="orderNumber" required maxlength="20" autocomplete="off" placeholder="BG-10001"></label>
+        <label class="co-field">Email used for the order <input name="email" type="email" required maxlength="254" autocomplete="email"></label>
+        <button class="btn btn--primary" type="submit">Look up my order</button>
+      </form>
+      <div id="osMsg" role="alert"></div>
+    </section>
+    <div id="osResult"></div>
+    <p class="co-small">Ordered on our Shopify store instead (order numbers without "BG-")? Check it in your <a href="https://hgbdzb-sn.myshopify.com/account" target="_blank" rel="noopener">Shopify account</a>.</p>
+  </div></main>
+  <script src="js/order-status.js"></script>
+</body>
+</html>
