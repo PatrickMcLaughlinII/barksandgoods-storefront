@@ -2,7 +2,7 @@
   "name": "Barks & Goods public API",
   "description": "Read-only JSON for AI assistants (such as Jarvis). Dog beds, harnesses, crates, treats and more, sold through Shopify checkout.",
   "version": 1,
-  "generatedAt": "2026-12-04T02:16:54+00:00",
+  "generatedAt": "2026-12-10T21:40:10+00:00",
   "site": "https://barksandgoods.com",
   "checkoutDomain": "hgbdzb-sn.myshopify.com",
   "docs": "https://barksandgoods.com/api/README.md",

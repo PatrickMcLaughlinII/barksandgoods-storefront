@@ -260,7 +260,7 @@ def build(raw: list[dict]) -> dict:
             "excerpt": excerpt(text),
             "descriptionHtml": clean_html(p["html"]),
             "options": options if has_options else [],
-            "images": p["images"][:8],
+            "images": p["images"],
             "variants": [{**v, "options": v["options"] if has_options else []} for v in p["variants"]],
         })
     used = {p["category"] for p in products}

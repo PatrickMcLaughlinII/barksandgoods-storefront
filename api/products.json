@@ -1,10 +1,72 @@
 {
-  "generatedAt": "2026-12-04T02:16:54+00:00",
+  "generatedAt": "2026-12-10T21:40:10+00:00",
   "currency": "USD",
-  "count": 124,
+  "count": 126,
   "freeShippingThreshold": 70,
   "notes": "Read-only snapshot. Prices and stock are as of generatedAt; Shopify checkout shows the final price. cartUrl opens a Shopify cart with 1 of that item; change ':1' to another quantity, or join several as 'VARIANT:QTY,VARIANT:QTY'.",
   "products": [
+    {
+      "id": 15560437563645,
+      "handle": "pawhut-4-step-pet-stairs-for-dogs-and-cats-gray",
+      "title": "PawHut 4-Step Pet Stairs for Dogs and Cats - Gray",
+      "category": "travel",
+      "categoryName": "Travel, Ramps & Stairs",
+      "price": 75,
+      "priceMin": 75,
+      "priceMax": 75,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": true,
+      "shipsFromUS": true,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/6d041ff9-4b79-4480-a406-5593ecf9b12d.jpg?v=1796610531",
+      "summary": "A PawHut 4-step stair-shaped pet tree for indoor cats or dogs, with a sisal scratching post. Size 23.5\" x 16\" x 23.25\", 110 lb max load, in gray. Specification Product Information…",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawhut-4-step-pet-stairs-for-dogs-and-cats-gray",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72219733197053:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72219733197053,
+          "title": "Gray",
+          "options": [
+            "Gray"
+          ],
+          "price": 75,
+          "compareAtPrice": null,
+          "available": true,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72219733197053:1?ref=jarvis"
+        }
+      ]
+    },
+    {
+      "id": 15519250284797,
+      "handle": "32-5-inch-furniture-dog-crate-for-small-dogs",
+      "title": "32.5-Inch Furniture Dog Crate for Small Dogs",
+      "category": "crates",
+      "categoryName": "Crates, Kennels & Gates",
+      "price": 110,
+      "priceMin": 110,
+      "priceMax": 110,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": true,
+      "shipsFromUS": true,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/9d00a1dc-1c00-47fd-a0aa-364f5347a1e0.jpg?v=1795398345",
+      "summary": "A 32.5-inch furniture-style dog crate for small dogs, with wheels, two doors, and a wooden end-table look. Heavy-duty indoor kennel that can sit in a living room like a side table.",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/32-5-inch-furniture-dog-crate-for-small-dogs",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72020543078653:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72020543078653,
+          "title": "Brown",
+          "options": [
+            "Brown"
+          ],
+          "price": 110,
+          "compareAtPrice": null,
+          "available": true,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72020543078653:1?ref=jarvis"
+        }
+      ]
+    },
     {
       "id": 15544445075709,
       "handle": "seedshub-pet-hair-removing-and-deodorizing-laundry-pods",
@@ -109,7 +171,7 @@
       "priceMax": 320.27,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/Happy-Tummy-Pumpkin-Ginger-Probiotic-Dog-Treats.png?v=1795747095",
       "summary": "Crunchy pumpkin and ginger dog treats made with oats and Greek yogurt. Intended for supplemental treating only; not a treatment for digestive problems. Made and sourced in the…",
@@ -124,7 +186,7 @@
           ],
           "price": 320.27,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089700237565:1?ref=jarvis"
         },
         {
@@ -135,7 +197,7 @@
           ],
           "price": 158.9,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089700270333:1?ref=jarvis"
         },
         {
@@ -146,7 +208,7 @@
           ],
           "price": 80.07,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089700303101:1?ref=jarvis"
         }
       ]
@@ -162,7 +224,7 @@
       "priceMax": 31.54,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/Grilled-Cheese-Tomato-Soup-Crunchy-Dog-Treats-1.png?v=1795747060",
       "summary": "Bring comforting diner-style flavor to treat time with Grilled Cheese & Tomato Soup Crunchy Dog Treats! These fun bakery-style treats combine cheesy, buttery bones with savory…",
@@ -177,7 +239,7 @@
           ],
           "price": 31.54,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089697321213:1?ref=jarvis"
         },
         {
@@ -188,7 +250,7 @@
           ],
           "price": 15.77,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089697353981:1?ref=jarvis"
         },
         {
@@ -199,7 +261,7 @@
           ],
           "price": 11.83,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089697386749:1?ref=jarvis"
         },
         {
@@ -210,7 +272,7 @@
           ],
           "price": 7.88,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089697419517:1?ref=jarvis"
         },
         {
@@ -221,7 +283,7 @@
           ],
           "price": 3.94,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089697452285:1?ref=jarvis"
         }
       ]
@@ -237,7 +299,7 @@
       "priceMax": 320.31,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/Farmhouse-Breakfast-Bacon-Soft-Dog-Treats.png?v=1795746838",
       "summary": "Give your customers a delicious breakfast-inspired treat dogs love with BeyondWhiskers Farmhouse Breakfast Soft Dog Treats. Made with real whole egg, natural bacon flavor, and…",
@@ -252,7 +314,7 @@
           ],
           "price": 320.31,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089684607229:1?ref=jarvis"
         },
         {
@@ -263,7 +325,7 @@
           ],
           "price": 158.92,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089684639997:1?ref=jarvis"
         },
         {
@@ -274,7 +336,7 @@
           ],
           "price": 80.07,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089684672765:1?ref=jarvis"
         }
       ]
@@ -290,7 +352,7 @@
       "priceMax": 320.31,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/Sweet-Potato-and-Honey-Bliss-Soft-Dog-Treats-Bulk.jpg?v=1795746837",
       "summary": "Introducing our Sweet Potato and Honey Bliss Soft Dog Treats, the wholesome and delicious way to reward your furry friend! Made with all-natural ingredients, including sweet…",
@@ -305,7 +367,7 @@
           ],
           "price": 320.31,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089684476157:1?ref=jarvis"
         },
         {
@@ -316,7 +378,7 @@
           ],
           "price": 160.14,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089684508925:1?ref=jarvis"
         },
         {
@@ -327,7 +389,7 @@
           ],
           "price": 80.07,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089684541693:1?ref=jarvis"
         }
       ]
@@ -343,7 +405,7 @@
       "priceMax": 320.27,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/Smoked-Bacon-Crunchy-Bones-Dog-Treats-Wholesale-Bulk-Dog-Treats.jpg?v=1795746812",
       "summary": "Give your customers a classic smoky bacon treat dogs love with Smoked Bacon Crunchy Bones Dog Treats. Made with wholesome bakery ingredients, natural bacon flavor, and liquid…",
@@ -358,7 +420,7 @@
           ],
           "price": 320.27,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089683329277:1?ref=jarvis"
         },
         {
@@ -369,7 +431,7 @@
           ],
           "price": 160.15,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089683362045:1?ref=jarvis"
         },
         {
@@ -380,7 +442,7 @@
           ],
           "price": 80.07,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089683394813:1?ref=jarvis"
         }
       ]
@@ -396,7 +458,7 @@
       "priceMax": 31.54,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/Beef-Liver-Bacon-Cheese-Dog-Treats-scaled.jpg?v=1795746807",
       "summary": "Treat your dog to a savory combination of beef liver, bacon, and cheddar cheese with these crunchy dog treats packed with flavor. Made with wholesome ingredients including…",
@@ -411,7 +473,7 @@
           ],
           "price": 31.54,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089683099901:1?ref=jarvis"
         },
         {
@@ -422,7 +484,7 @@
           ],
           "price": 15.77,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089683132669:1?ref=jarvis"
         },
         {
@@ -433,7 +495,7 @@
           ],
           "price": 11.83,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089683165437:1?ref=jarvis"
         },
         {
@@ -444,7 +506,7 @@
           ],
           "price": 7.88,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089683198205:1?ref=jarvis"
         },
         {
@@ -455,7 +517,7 @@
           ],
           "price": 3.94,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089683230973:1?ref=jarvis"
         }
       ]
@@ -471,7 +533,7 @@
       "priceMax": 31.54,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/Apple-Orchard-Crunchy-Chicken-Bites-Clean-Product-Photo-Optimized-WebP.webp?v=1795746784",
       "summary": "Chicken Dog Treats with a delicious chicken and apple flavor combination and a satisfying crunchy texture dogs love. Apple Orchard Chicken Bites are made and sourced in the USA…",
@@ -486,7 +548,7 @@
           ],
           "price": 31.54,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089682379005:1?ref=jarvis"
         },
         {
@@ -497,7 +559,7 @@
           ],
           "price": 15.77,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089682411773:1?ref=jarvis"
         },
         {
@@ -508,7 +570,7 @@
           ],
           "price": 11.83,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089682444541:1?ref=jarvis"
         },
         {
@@ -519,7 +581,7 @@
           ],
           "price": 7.88,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089682477309:1?ref=jarvis"
         },
         {
@@ -530,7 +592,7 @@
           ],
           "price": 3.94,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089682510077:1?ref=jarvis"
         }
       ]
@@ -546,7 +608,7 @@
       "priceMax": 58.51,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/premium_pet_product_catalog_photography_a_content_golden_retriever_sitting_calml_2.jpg?v=1795746680",
       "summary": "Product Overview Height: 37 inches Weight: 7 oz Discover the Perfect Fusion of Style, Strength, and Sustainability with Monli Leashes! Unleash the joy of every walk with our Monli…",
@@ -561,7 +623,7 @@
           ],
           "price": 58.51,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089675989245:1?ref=jarvis"
         },
         {
@@ -572,7 +634,7 @@
           ],
           "price": 58.51,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089676022013:1?ref=jarvis"
         },
         {
@@ -583,7 +645,7 @@
           ],
           "price": 58.51,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089676054781:1?ref=jarvis"
         },
         {
@@ -594,7 +656,7 @@
           ],
           "price": 58.51,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089676087549:1?ref=jarvis"
         },
         {
@@ -605,7 +667,7 @@
           ],
           "price": 58.51,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089676120317:1?ref=jarvis"
         },
         {
@@ -616,7 +678,7 @@
           ],
           "price": 58.51,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089676153085:1?ref=jarvis"
         },
         {
@@ -627,7 +689,7 @@
           ],
           "price": 58.51,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089676185853:1?ref=jarvis"
         },
         {
@@ -638,7 +700,7 @@
           ],
           "price": 58.51,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089676218621:1?ref=jarvis"
         }
       ]
@@ -654,7 +716,7 @@
       "priceMax": 22.25,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/eco-conscious_pet_toys_penguin_rope_toy.png?v=1795746670",
       "summary": "Product Overview Height: 0.458 feet / 5.5 inches Weight: 5.4 oz （For pups up to 50lbs） \"Kaixin\" is a Chinese name that translates to \"happiness\" or \"joy\" in English. embodies the…",
@@ -667,7 +729,7 @@
           "options": [],
           "price": 22.25,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089675661565:1?ref=jarvis"
         }
       ]
@@ -683,7 +745,7 @@
       "priceMax": 31.54,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/Chicken-Mozzarella-Medley-Soft-Dog-Treats.jpg?v=1795746548",
       "summary": "Treat your dog to the delicious combination of savory chicken, mozzarella flavor, and wholesome fruits and vegetables with Chicken & Mozzarella Medley Soft Dog Treats. Made with…",
@@ -698,7 +760,7 @@
           ],
           "price": 31.54,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089671237885:1?ref=jarvis"
         },
         {
@@ -709,7 +771,7 @@
           ],
           "price": 15.77,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089671270653:1?ref=jarvis"
         },
         {
@@ -720,7 +782,7 @@
           ],
           "price": 11.83,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089671303421:1?ref=jarvis"
         },
         {
@@ -731,7 +793,7 @@
           ],
           "price": 7.88,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089671336189:1?ref=jarvis"
         },
         {
@@ -742,7 +804,7 @@
           ],
           "price": 3.94,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089671368957:1?ref=jarvis"
         }
       ]
@@ -758,7 +820,7 @@
       "priceMax": 31.54,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/22327d45-5daba1_a5354f993f444a358041f02f2502be71_mv2-scaled.jpg?v=1795746534",
       "summary": "Give your dog a delicious combination of savory and wholesome flavors with Spinach, Kale, Mozzarella, Turkey & Sweet Potato Soft Dog Treats. Made with real turkey, sweet potato,…",
@@ -773,7 +835,7 @@
           ],
           "price": 31.54,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089670549757:1?ref=jarvis"
         },
         {
@@ -784,7 +846,7 @@
           ],
           "price": 15.77,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089670582525:1?ref=jarvis"
         },
         {
@@ -795,7 +857,7 @@
           ],
           "price": 11.83,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089670615293:1?ref=jarvis"
         },
         {
@@ -806,7 +868,7 @@
           ],
           "price": 7.88,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089670648061:1?ref=jarvis"
         },
         {
@@ -817,7 +879,7 @@
           ],
           "price": 3.94,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089670680829:1?ref=jarvis"
         }
       ]
@@ -833,7 +895,7 @@
       "priceMax": 2119.03,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/Wild-Caught-Sardines-for-Dogs-Cats.png?v=1795746521",
       "summary": "Wild-caught dehydrated sardines for dogs and cats are made from 100% wild-caught ocean sardines. All-natural, hormone- and antibiotic-free, with no additives, fillers, artificial…",
@@ -849,7 +911,7 @@
           ],
           "price": 2119.03,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089669501181:1?ref=jarvis"
         },
         {
@@ -861,7 +923,7 @@
           ],
           "price": 1084.15,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089669533949:1?ref=jarvis"
         },
         {
@@ -873,7 +935,7 @@
           ],
           "price": 554.39,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089669566717:1?ref=jarvis"
         },
         {
@@ -885,7 +947,7 @@
           ],
           "price": 554.39,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089669599485:1?ref=jarvis"
         },
         {
@@ -897,7 +959,7 @@
           ],
           "price": 1084.15,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089669632253:1?ref=jarvis"
         },
         {
@@ -909,7 +971,7 @@
           ],
           "price": 2119.03,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72089669665021:1?ref=jarvis"
         }
       ]
@@ -956,7 +1018,7 @@
       "priceMax": 105,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/4f5ea275-5daba1_d5d3f5045fa44297962fcc85e95d9f0b_mv2.jpg?v=1795633880",
       "summary": "Choose a complete pack: 20 × 4 oz, 10 × 8 oz, 7 × 12 oz, or 5 × 1 lb finished bags. Select your treat, bag color and service. Full-Service: matching front/back label stock,…",
@@ -971,7 +1033,7 @@
           ],
           "price": 105,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72074246324477:1?ref=jarvis"
         },
         {
@@ -982,7 +1044,7 @@
           ],
           "price": 105,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72074246357245:1?ref=jarvis"
         },
         {
@@ -993,7 +1055,7 @@
           ],
           "price": 105,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72074246390013:1?ref=jarvis"
         },
         {
@@ -1004,425 +1066,37 @@
           ],
           "price": 105,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72074246422781:1?ref=jarvis"
         }
       ]
     },
     {
-      "id": 15528859828477,
-      "handle": "pawsome-dog-collar-28",
-      "title": "Pawsome Dog Collar - #28",
-      "category": "walk",
-      "categoryName": "Harnesses, Leashes & Collars",
-      "price": 38.01,
-      "priceMin": 38.01,
-      "priceMax": 38.01,
-      "compareAtPrice": null,
-      "currency": "USD",
-      "available": true,
-      "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/000CC159-2B48-4A3E-BE11-EA650069280B.jpg?v=1795578955",
-      "summary": "Pawsome Pets New York Dog and cat collars Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawsome-dog-collar-28",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684702973:1?ref=jarvis",
-      "variants": [
-        {
-          "id": 72058684702973,
-          "title": "XS",
-          "options": [
-            "XS"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684702973:1?ref=jarvis"
-        },
-        {
-          "id": 72058684735741,
-          "title": "SMALL",
-          "options": [
-            "SMALL"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684735741:1?ref=jarvis"
-        },
-        {
-          "id": 72058684768509,
-          "title": "MEDIUM",
-          "options": [
-            "MEDIUM"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684768509:1?ref=jarvis"
-        },
-        {
-          "id": 72058684801277,
-          "title": "LARGE",
-          "options": [
-            "LARGE"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684801277:1?ref=jarvis"
-        },
-        {
-          "id": 72058684834045,
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684834045:1?ref=jarvis"
-        }
-      ]
-    },
-    {
-      "id": 15528859795709,
-      "handle": "pawsome-dog-collar-25",
-      "title": "Pawsome Dog Collar - #25",
-      "category": "walk",
-      "categoryName": "Harnesses, Leashes & Collars",
-      "price": 38.01,
-      "priceMin": 38.01,
-      "priceMax": 38.01,
-      "compareAtPrice": null,
-      "currency": "USD",
-      "available": true,
-      "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/727CCADB-411A-4991-B1AA-88B6B21D2C3F.jpg?v=1795578955",
-      "summary": "Pawsome Pets New York Dog and cat collars Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawsome-dog-collar-25",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684539133:1?ref=jarvis",
-      "variants": [
-        {
-          "id": 72058684539133,
-          "title": "XS",
-          "options": [
-            "XS"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684539133:1?ref=jarvis"
-        },
-        {
-          "id": 72058684571901,
-          "title": "SMALL",
-          "options": [
-            "SMALL"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684571901:1?ref=jarvis"
-        },
-        {
-          "id": 72058684604669,
-          "title": "MEDIUM",
-          "options": [
-            "MEDIUM"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684604669:1?ref=jarvis"
-        },
-        {
-          "id": 72058684637437,
-          "title": "LARGE",
-          "options": [
-            "LARGE"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684637437:1?ref=jarvis"
-        },
-        {
-          "id": 72058684670205,
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684670205:1?ref=jarvis"
-        }
-      ]
-    },
-    {
-      "id": 15528859762941,
-      "handle": "pawsome-dog-collar-2",
-      "title": "Pawsome Dog Collar - #2",
-      "category": "walk",
-      "categoryName": "Harnesses, Leashes & Collars",
-      "price": 38.01,
-      "priceMin": 38.01,
-      "priceMax": 38.01,
-      "compareAtPrice": null,
-      "currency": "USD",
-      "available": true,
-      "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/97DCC55F-2A3C-48EC-9AEE-E0B69DAC5928_f273d481-ea51-4401-9e1b-b8ce291c5042.jpg?v=1795578957",
-      "summary": "Pawsome Pets New York Dog and cat collars Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawsome-dog-collar-2",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684375293:1?ref=jarvis",
-      "variants": [
-        {
-          "id": 72058684375293,
-          "title": "XS",
-          "options": [
-            "XS"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684375293:1?ref=jarvis"
-        },
-        {
-          "id": 72058684408061,
-          "title": "SMALL",
-          "options": [
-            "SMALL"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684408061:1?ref=jarvis"
-        },
-        {
-          "id": 72058684440829,
-          "title": "MEDIUM",
-          "options": [
-            "MEDIUM"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684440829:1?ref=jarvis"
-        },
-        {
-          "id": 72058684473597,
-          "title": "LARGE",
-          "options": [
-            "LARGE"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684473597:1?ref=jarvis"
-        },
-        {
-          "id": 72058684506365,
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684506365:1?ref=jarvis"
-        }
-      ]
-    },
-    {
-      "id": 15528859730173,
-      "handle": "bowtie-rainbow-heart",
-      "title": "Bowtie - Rainbow Heart",
+      "id": 15528859599101,
+      "handle": "cat-mom-hat-grey",
+      "title": "Cat Mom Hat - Grey",
       "category": "apparel",
       "categoryName": "Apparel & Accessories",
-      "price": 22.99,
-      "priceMin": 22.99,
-      "priceMax": 22.99,
+      "price": 40.01,
+      "priceMin": 40.01,
+      "priceMax": 40.01,
       "compareAtPrice": null,
       "currency": "USD",
       "available": true,
       "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/47681676598263_.pic.jpg?v=1795578959",
-      "summary": "Description: - G enuine Velcro straps attached to the back makes it easy to put the bow tie on the collar, re-position, and/or take off - Made with 100% cotton - Measures…",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/bowtie-rainbow-heart",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684309757:1?ref=jarvis",
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/41471675980683_.pic.jpg?v=1795578954",
+      "summary": "The cutest baseball cap, a must-have item for every season and daily! This CAT MOM lettering embroidered baseball cap is the perfect choice for everybody! Perfect for dog-walking,…",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/cat-mom-hat-grey",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682802429:1?ref=jarvis",
       "variants": [
         {
-          "id": 72058684309757,
-          "title": "XS/S",
-          "options": [
-            "XS/S"
-          ],
-          "price": 22.99,
+          "id": 72058682802429,
+          "title": "Default Title",
+          "options": [],
+          "price": 40.01,
           "compareAtPrice": null,
           "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684309757:1?ref=jarvis"
-        },
-        {
-          "id": 72058684342525,
-          "title": "M/L",
-          "options": [
-            "M/L"
-          ],
-          "price": 22.99,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684342525:1?ref=jarvis"
-        }
-      ]
-    },
-    {
-      "id": 15528859697405,
-      "handle": "pawsome-dog-collar-17",
-      "title": "Pawsome Dog Collar - #17",
-      "category": "walk",
-      "categoryName": "Harnesses, Leashes & Collars",
-      "price": 38.01,
-      "priceMin": 38.01,
-      "priceMax": 38.01,
-      "compareAtPrice": null,
-      "currency": "USD",
-      "available": true,
-      "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/3728B743-4093-4490-895B-E65A09F0A8C3.jpg?v=1795578954",
-      "summary": "Pawsome Pets New York Dog and cat collars Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawsome-dog-collar-17",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684145917:1?ref=jarvis",
-      "variants": [
-        {
-          "id": 72058684145917,
-          "title": "XS",
-          "options": [
-            "XS"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684145917:1?ref=jarvis"
-        },
-        {
-          "id": 72058684178685,
-          "title": "SMALL",
-          "options": [
-            "SMALL"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684178685:1?ref=jarvis"
-        },
-        {
-          "id": 72058684211453,
-          "title": "MEDIUM",
-          "options": [
-            "MEDIUM"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684211453:1?ref=jarvis"
-        },
-        {
-          "id": 72058684244221,
-          "title": "LARGE",
-          "options": [
-            "LARGE"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684244221:1?ref=jarvis"
-        },
-        {
-          "id": 72058684276989,
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684276989:1?ref=jarvis"
-        }
-      ]
-    },
-    {
-      "id": 15528859664637,
-      "handle": "pawsome-dog-collar-24",
-      "title": "Pawsome Dog Collar - #24",
-      "category": "walk",
-      "categoryName": "Harnesses, Leashes & Collars",
-      "price": 38.01,
-      "priceMin": 38.01,
-      "priceMax": 38.01,
-      "compareAtPrice": null,
-      "currency": "USD",
-      "available": true,
-      "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/E6007A0B-C8C6-4BB9-91DF-8A44F5A15242.jpg?v=1795578954",
-      "summary": "Pawsome Pets New York Dog and cat collars Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawsome-dog-collar-24",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683719933:1?ref=jarvis",
-      "variants": [
-        {
-          "id": 72058683719933,
-          "title": "XS",
-          "options": [
-            "XS"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683719933:1?ref=jarvis"
-        },
-        {
-          "id": 72058683752701,
-          "title": "SMALL",
-          "options": [
-            "SMALL"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683752701:1?ref=jarvis"
-        },
-        {
-          "id": 72058683785469,
-          "title": "MEDIUM",
-          "options": [
-            "MEDIUM"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683785469:1?ref=jarvis"
-        },
-        {
-          "id": 72058683818237,
-          "title": "LARGE",
-          "options": [
-            "LARGE"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683818237:1?ref=jarvis"
-        },
-        {
-          "id": 72058683851005,
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683851005:1?ref=jarvis"
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682802429:1?ref=jarvis"
         }
       ]
     },
@@ -1491,31 +1165,135 @@
       ]
     },
     {
-      "id": 15528859599101,
-      "handle": "cat-mom-hat-grey",
-      "title": "Cat Mom Hat - Grey",
-      "category": "apparel",
-      "categoryName": "Apparel & Accessories",
-      "price": 40.01,
-      "priceMin": 40.01,
-      "priceMax": 40.01,
+      "id": 15528859107581,
+      "handle": "waste-bag-holder-oh-my-bee",
+      "title": "Waste Bag Holder-Oh My Bee",
+      "category": "walk",
+      "categoryName": "Harnesses, Leashes & Collars",
+      "price": 23,
+      "priceMin": 23,
+      "priceMax": 23,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": false,
+      "shipsFromUS": false,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/28451661291631_.pic.jpg?v=1795578954",
+      "summary": "Heavyweight neoprene material Includes one standard waste bag roll Black clasp to clip onto your leash or bag Small zipper pull Measures 3\" x 2.5\" x 2\" Spot clean with soap and…",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/waste-bag-holder-oh-my-bee",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681786621:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72058681786621,
+          "title": "Default Title",
+          "options": [],
+          "price": 23,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681786621:1?ref=jarvis"
+        }
+      ]
+    },
+    {
+      "id": 15528859009277,
+      "handle": "rope-leash-larkspur",
+      "title": "Rope Leash - Larkspur",
+      "category": "walk",
+      "categoryName": "Harnesses, Leashes & Collars",
+      "price": 55.91,
+      "priceMin": 55.91,
+      "priceMax": 55.91,
       "compareAtPrice": null,
       "currency": "USD",
       "available": true,
       "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/41471675980683_.pic.jpg?v=1795578954",
-      "summary": "The cutest baseball cap, a must-have item for every season and daily! This CAT MOM lettering embroidered baseball cap is the perfect choice for everybody! Perfect for dog-walking,…",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/cat-mom-hat-grey",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682802429:1?ref=jarvis",
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/47991676652515_.pic.jpg?v=1795578954",
+      "summary": "Our Pawsome Rope Leashes will add a pop of color to any pets's wardrobe! Description: - Made with strong, 100% cotton rope and natural dye - Rope is hand-spliced and ends are…",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/rope-leash-larkspur",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681590013:1?ref=jarvis",
       "variants": [
         {
-          "id": 72058682802429,
+          "id": 72058681590013,
           "title": "Default Title",
           "options": [],
-          "price": 40.01,
+          "price": 55.91,
           "compareAtPrice": null,
           "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682802429:1?ref=jarvis"
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681590013:1?ref=jarvis"
+        }
+      ]
+    },
+    {
+      "id": 15528859664637,
+      "handle": "pawsome-dog-collar-24",
+      "title": "Pawsome Dog Collar - #24",
+      "category": "walk",
+      "categoryName": "Harnesses, Leashes & Collars",
+      "price": 38.01,
+      "priceMin": 38.01,
+      "priceMax": 38.01,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": false,
+      "shipsFromUS": false,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/E6007A0B-C8C6-4BB9-91DF-8A44F5A15242.jpg?v=1795578954",
+      "summary": "Pawsome Pets New York Dog and cat collars Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawsome-dog-collar-24",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683719933:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72058683719933,
+          "title": "XS",
+          "options": [
+            "XS"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683719933:1?ref=jarvis"
+        },
+        {
+          "id": 72058683752701,
+          "title": "SMALL",
+          "options": [
+            "SMALL"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683752701:1?ref=jarvis"
+        },
+        {
+          "id": 72058683785469,
+          "title": "MEDIUM",
+          "options": [
+            "MEDIUM"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683785469:1?ref=jarvis"
+        },
+        {
+          "id": 72058683818237,
+          "title": "LARGE",
+          "options": [
+            "LARGE"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683818237:1?ref=jarvis"
+        },
+        {
+          "id": 72058683851005,
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683851005:1?ref=jarvis"
         }
       ]
     },
@@ -1545,203 +1323,6 @@
           "compareAtPrice": null,
           "available": true,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683556093:1?ref=jarvis"
-        }
-      ]
-    },
-    {
-      "id": 15528859533565,
-      "handle": "pawsome-dog-collar-19",
-      "title": "Pawsome Dog Collar - #19",
-      "category": "walk",
-      "categoryName": "Harnesses, Leashes & Collars",
-      "price": 38.01,
-      "priceMin": 38.01,
-      "priceMax": 38.01,
-      "compareAtPrice": null,
-      "currency": "USD",
-      "available": true,
-      "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/8F94B907-B3F5-413A-880D-78350F45B1A9.jpg?v=1795578954",
-      "summary": "Pawsome Pets New York Dog and cat collars Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawsome-dog-collar-19",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682835197:1?ref=jarvis",
-      "variants": [
-        {
-          "id": 72058682835197,
-          "title": "XS",
-          "options": [
-            "XS"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682835197:1?ref=jarvis"
-        },
-        {
-          "id": 72058682867965,
-          "title": "SMALL",
-          "options": [
-            "SMALL"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682867965:1?ref=jarvis"
-        },
-        {
-          "id": 72058682900733,
-          "title": "MEDIUM",
-          "options": [
-            "MEDIUM"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682900733:1?ref=jarvis"
-        },
-        {
-          "id": 72058682933501,
-          "title": "LARGE",
-          "options": [
-            "LARGE"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682933501:1?ref=jarvis"
-        },
-        {
-          "id": 72058682966269,
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682966269:1?ref=jarvis"
-        }
-      ]
-    },
-    {
-      "id": 15528859500797,
-      "handle": "rope-leash-light-grey",
-      "title": "Rope Leash - Light Grey",
-      "category": "walk",
-      "categoryName": "Harnesses, Leashes & Collars",
-      "price": 55.91,
-      "priceMin": 55.91,
-      "priceMax": 55.91,
-      "compareAtPrice": null,
-      "currency": "USD",
-      "available": true,
-      "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/47831676600676_.pic.jpg?v=1795578955",
-      "summary": "Our Pawsome Rope Leashes will add a pop of color to any pets's wardrobe! Description: - Made with strong, 100% cotton rope and natural dye - Rope is hand-spliced and ends are…",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/rope-leash-light-grey",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683031805:1?ref=jarvis",
-      "variants": [
-        {
-          "id": 72058683031805,
-          "title": "Default Title",
-          "options": [],
-          "price": 55.91,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683031805:1?ref=jarvis"
-        }
-      ]
-    },
-    {
-      "id": 15528859468029,
-      "handle": "rope-leash-forget-me-not",
-      "title": "Rope Leash - Forget-Me-Not",
-      "category": "walk",
-      "categoryName": "Harnesses, Leashes & Collars",
-      "price": 55.91,
-      "priceMin": 55.91,
-      "priceMax": 55.91,
-      "compareAtPrice": null,
-      "currency": "USD",
-      "available": true,
-      "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/48211676662279_.pic.jpg?v=1795578955",
-      "summary": "Our Pawsome Rope Leashes will add a pop of color to any pets's wardrobe! Description: - Made with strong, 100% cotton rope and natural dye - Rope is hand-spliced and ends are…",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/rope-leash-forget-me-not",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682999037:1?ref=jarvis",
-      "variants": [
-        {
-          "id": 72058682999037,
-          "title": "Default Title",
-          "options": [],
-          "price": 55.91,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682999037:1?ref=jarvis"
-        }
-      ]
-    },
-    {
-      "id": 15528859435261,
-      "handle": "bandana-hunter",
-      "title": "Bandana - Hunter",
-      "category": "apparel",
-      "categoryName": "Apparel & Accessories",
-      "price": 30,
-      "priceMin": 30,
-      "priceMax": 30,
-      "compareAtPrice": null,
-      "currency": "USD",
-      "available": true,
-      "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/44151676328303_.pic.jpg?v=1795578955",
-      "summary": "- Handmade from 100% cotton fabric with our signature Pawsome Pets logo - Each bandana is cut and sewn to order - Bandana is made as a square to allow it to be rolled or laid flat…",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/bandana-hunter",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682671357:1?ref=jarvis",
-      "variants": [
-        {
-          "id": 72058682671357,
-          "title": "XS",
-          "options": [
-            "XS"
-          ],
-          "price": 30,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682671357:1?ref=jarvis"
-        },
-        {
-          "id": 72058682704125,
-          "title": "SMALL",
-          "options": [
-            "SMALL"
-          ],
-          "price": 30,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682704125:1?ref=jarvis"
-        },
-        {
-          "id": 72058682736893,
-          "title": "MEDIUM",
-          "options": [
-            "MEDIUM"
-          ],
-          "price": 30,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682736893:1?ref=jarvis"
-        },
-        {
-          "id": 72058682769661,
-          "title": "LARGE",
-          "options": [
-            "LARGE"
-          ],
-          "price": 30,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682769661:1?ref=jarvis"
         }
       ]
     },
@@ -1854,6 +1435,760 @@
       ]
     },
     {
+      "id": 15528859730173,
+      "handle": "bowtie-rainbow-heart",
+      "title": "Bowtie - Rainbow Heart",
+      "category": "apparel",
+      "categoryName": "Apparel & Accessories",
+      "price": 22.99,
+      "priceMin": 22.99,
+      "priceMax": 22.99,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": false,
+      "shipsFromUS": false,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/47681676598263_.pic.jpg?v=1795578959",
+      "summary": "Description: - G enuine Velcro straps attached to the back makes it easy to put the bow tie on the collar, re-position, and/or take off - Made with 100% cotton - Measures…",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/bowtie-rainbow-heart",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684309757:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72058684309757,
+          "title": "XS/S",
+          "options": [
+            "XS/S"
+          ],
+          "price": 22.99,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684309757:1?ref=jarvis"
+        },
+        {
+          "id": 72058684342525,
+          "title": "M/L",
+          "options": [
+            "M/L"
+          ],
+          "price": 22.99,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684342525:1?ref=jarvis"
+        }
+      ]
+    },
+    {
+      "id": 15528859435261,
+      "handle": "bandana-hunter",
+      "title": "Bandana - Hunter",
+      "category": "apparel",
+      "categoryName": "Apparel & Accessories",
+      "price": 30,
+      "priceMin": 30,
+      "priceMax": 30,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": false,
+      "shipsFromUS": false,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/44151676328303_.pic.jpg?v=1795578955",
+      "summary": "- Handmade from 100% cotton fabric with our signature Pawsome Pets logo - Each bandana is cut and sewn to order - Bandana is made as a square to allow it to be rolled or laid flat…",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/bandana-hunter",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682671357:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72058682671357,
+          "title": "XS",
+          "options": [
+            "XS"
+          ],
+          "price": 30,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682671357:1?ref=jarvis"
+        },
+        {
+          "id": 72058682704125,
+          "title": "SMALL",
+          "options": [
+            "SMALL"
+          ],
+          "price": 30,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682704125:1?ref=jarvis"
+        },
+        {
+          "id": 72058682736893,
+          "title": "MEDIUM",
+          "options": [
+            "MEDIUM"
+          ],
+          "price": 30,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682736893:1?ref=jarvis"
+        },
+        {
+          "id": 72058682769661,
+          "title": "LARGE",
+          "options": [
+            "LARGE"
+          ],
+          "price": 30,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682769661:1?ref=jarvis"
+        }
+      ]
+    },
+    {
+      "id": 15528859828477,
+      "handle": "pawsome-dog-collar-28",
+      "title": "Pawsome Dog Collar - #28",
+      "category": "walk",
+      "categoryName": "Harnesses, Leashes & Collars",
+      "price": 38.01,
+      "priceMin": 38.01,
+      "priceMax": 38.01,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": false,
+      "shipsFromUS": false,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/000CC159-2B48-4A3E-BE11-EA650069280B.jpg?v=1795578955",
+      "summary": "Pawsome Pets New York Dog and cat collars Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawsome-dog-collar-28",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684702973:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72058684702973,
+          "title": "XS",
+          "options": [
+            "XS"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684702973:1?ref=jarvis"
+        },
+        {
+          "id": 72058684735741,
+          "title": "SMALL",
+          "options": [
+            "SMALL"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684735741:1?ref=jarvis"
+        },
+        {
+          "id": 72058684768509,
+          "title": "MEDIUM",
+          "options": [
+            "MEDIUM"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684768509:1?ref=jarvis"
+        },
+        {
+          "id": 72058684801277,
+          "title": "LARGE",
+          "options": [
+            "LARGE"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684801277:1?ref=jarvis"
+        },
+        {
+          "id": 72058684834045,
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684834045:1?ref=jarvis"
+        }
+      ]
+    },
+    {
+      "id": 15528859762941,
+      "handle": "pawsome-dog-collar-2",
+      "title": "Pawsome Dog Collar - #2",
+      "category": "walk",
+      "categoryName": "Harnesses, Leashes & Collars",
+      "price": 38.01,
+      "priceMin": 38.01,
+      "priceMax": 38.01,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": true,
+      "shipsFromUS": false,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/97DCC55F-2A3C-48EC-9AEE-E0B69DAC5928_f273d481-ea51-4401-9e1b-b8ce291c5042.jpg?v=1795578957",
+      "summary": "Pawsome Pets New York Dog and cat collars Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawsome-dog-collar-2",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684375293:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72058684375293,
+          "title": "XS",
+          "options": [
+            "XS"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": true,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684375293:1?ref=jarvis"
+        },
+        {
+          "id": 72058684408061,
+          "title": "SMALL",
+          "options": [
+            "SMALL"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": true,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684408061:1?ref=jarvis"
+        },
+        {
+          "id": 72058684440829,
+          "title": "MEDIUM",
+          "options": [
+            "MEDIUM"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": true,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684440829:1?ref=jarvis"
+        },
+        {
+          "id": 72058684473597,
+          "title": "LARGE",
+          "options": [
+            "LARGE"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": true,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684473597:1?ref=jarvis"
+        },
+        {
+          "id": 72058684506365,
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": true,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684506365:1?ref=jarvis"
+        }
+      ]
+    },
+    {
+      "id": 15528859795709,
+      "handle": "pawsome-dog-collar-25",
+      "title": "Pawsome Dog Collar - #25",
+      "category": "walk",
+      "categoryName": "Harnesses, Leashes & Collars",
+      "price": 38.01,
+      "priceMin": 38.01,
+      "priceMax": 38.01,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": false,
+      "shipsFromUS": false,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/727CCADB-411A-4991-B1AA-88B6B21D2C3F.jpg?v=1795578955",
+      "summary": "Pawsome Pets New York Dog and cat collars Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawsome-dog-collar-25",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684539133:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72058684539133,
+          "title": "XS",
+          "options": [
+            "XS"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684539133:1?ref=jarvis"
+        },
+        {
+          "id": 72058684571901,
+          "title": "SMALL",
+          "options": [
+            "SMALL"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684571901:1?ref=jarvis"
+        },
+        {
+          "id": 72058684604669,
+          "title": "MEDIUM",
+          "options": [
+            "MEDIUM"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684604669:1?ref=jarvis"
+        },
+        {
+          "id": 72058684637437,
+          "title": "LARGE",
+          "options": [
+            "LARGE"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684637437:1?ref=jarvis"
+        },
+        {
+          "id": 72058684670205,
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684670205:1?ref=jarvis"
+        }
+      ]
+    },
+    {
+      "id": 15528859697405,
+      "handle": "pawsome-dog-collar-17",
+      "title": "Pawsome Dog Collar - #17",
+      "category": "walk",
+      "categoryName": "Harnesses, Leashes & Collars",
+      "price": 38.01,
+      "priceMin": 38.01,
+      "priceMax": 38.01,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": true,
+      "shipsFromUS": false,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/3728B743-4093-4490-895B-E65A09F0A8C3.jpg?v=1795578954",
+      "summary": "Pawsome Pets New York Dog and cat collars Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawsome-dog-collar-17",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684145917:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72058684145917,
+          "title": "XS",
+          "options": [
+            "XS"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": true,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684145917:1?ref=jarvis"
+        },
+        {
+          "id": 72058684178685,
+          "title": "SMALL",
+          "options": [
+            "SMALL"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": true,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684178685:1?ref=jarvis"
+        },
+        {
+          "id": 72058684211453,
+          "title": "MEDIUM",
+          "options": [
+            "MEDIUM"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": true,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684211453:1?ref=jarvis"
+        },
+        {
+          "id": 72058684244221,
+          "title": "LARGE",
+          "options": [
+            "LARGE"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": true,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684244221:1?ref=jarvis"
+        },
+        {
+          "id": 72058684276989,
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": true,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058684276989:1?ref=jarvis"
+        }
+      ]
+    },
+    {
+      "id": 15528859533565,
+      "handle": "pawsome-dog-collar-19",
+      "title": "Pawsome Dog Collar - #19",
+      "category": "walk",
+      "categoryName": "Harnesses, Leashes & Collars",
+      "price": 38.01,
+      "priceMin": 38.01,
+      "priceMax": 38.01,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": false,
+      "shipsFromUS": false,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/8F94B907-B3F5-413A-880D-78350F45B1A9.jpg?v=1795578954",
+      "summary": "Pawsome Pets New York Dog and cat collars Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawsome-dog-collar-19",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682835197:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72058682835197,
+          "title": "XS",
+          "options": [
+            "XS"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682835197:1?ref=jarvis"
+        },
+        {
+          "id": 72058682867965,
+          "title": "SMALL",
+          "options": [
+            "SMALL"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682867965:1?ref=jarvis"
+        },
+        {
+          "id": 72058682900733,
+          "title": "MEDIUM",
+          "options": [
+            "MEDIUM"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682900733:1?ref=jarvis"
+        },
+        {
+          "id": 72058682933501,
+          "title": "LARGE",
+          "options": [
+            "LARGE"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682933501:1?ref=jarvis"
+        },
+        {
+          "id": 72058682966269,
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682966269:1?ref=jarvis"
+        }
+      ]
+    },
+    {
+      "id": 15528859304189,
+      "handle": "pawsome-dog-collar-23",
+      "title": "Pawsome Dog Collar - #23",
+      "category": "walk",
+      "categoryName": "Harnesses, Leashes & Collars",
+      "price": 38.01,
+      "priceMin": 38.01,
+      "priceMax": 38.01,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": false,
+      "shipsFromUS": false,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/1511431F-55D6-43B5-B478-35143D071637.jpg?v=1795578955",
+      "summary": "Pawsome Pets New York Dog and cat collars Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawsome-dog-collar-23",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681884925:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72058681884925,
+          "title": "XS",
+          "options": [
+            "XS"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681884925:1?ref=jarvis"
+        },
+        {
+          "id": 72058681917693,
+          "title": "SMALL",
+          "options": [
+            "SMALL"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681917693:1?ref=jarvis"
+        },
+        {
+          "id": 72058681950461,
+          "title": "MEDIUM",
+          "options": [
+            "MEDIUM"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681950461:1?ref=jarvis"
+        },
+        {
+          "id": 72058681983229,
+          "title": "LARGE",
+          "options": [
+            "LARGE"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681983229:1?ref=jarvis"
+        },
+        {
+          "id": 72058682015997,
+          "title": "XL",
+          "options": [
+            "XL"
+          ],
+          "price": 38.01,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682015997:1?ref=jarvis"
+        }
+      ]
+    },
+    {
+      "id": 15528859173117,
+      "handle": "step-in-harness-olive-green",
+      "title": "Step In Harness - Olive Green",
+      "category": "walk",
+      "categoryName": "Harnesses, Leashes & Collars",
+      "price": 52.33,
+      "priceMin": 40.32,
+      "priceMax": 88.37,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": false,
+      "shipsFromUS": false,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/51001677277387_.pic.jpg?v=1795578954",
+      "summary": "Simple yet charming, this sweet dog harness is designed in a cute color and looks great on all the breeds.Our designers promised this harness would bring you and your loved pups…",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/step-in-harness-olive-green",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682081533:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72058682081533,
+          "title": "XS / STEP IN & LEASH SET",
+          "options": [
+            "XS",
+            "STEP IN & LEASH SET"
+          ],
+          "price": 52.33,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682081533:1?ref=jarvis"
+        },
+        {
+          "id": 72058682114301,
+          "title": "XS / STEP IN HARNESS",
+          "options": [
+            "XS",
+            "STEP IN HARNESS"
+          ],
+          "price": 40.32,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682114301:1?ref=jarvis"
+        },
+        {
+          "id": 72058682147069,
+          "title": "SMALL / STEP IN & LEASH SET",
+          "options": [
+            "SMALL",
+            "STEP IN & LEASH SET"
+          ],
+          "price": 60.34,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682147069:1?ref=jarvis"
+        },
+        {
+          "id": 72058682179837,
+          "title": "SMALL / STEP IN HARNESS",
+          "options": [
+            "SMALL",
+            "STEP IN HARNESS"
+          ],
+          "price": 43.02,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682179837:1?ref=jarvis"
+        },
+        {
+          "id": 72058682212605,
+          "title": "MEDIUM / STEP IN & LEASH SET",
+          "options": [
+            "MEDIUM",
+            "STEP IN & LEASH SET"
+          ],
+          "price": 64.34,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682212605:1?ref=jarvis"
+        },
+        {
+          "id": 72058682245373,
+          "title": "MEDIUM / STEP IN HARNESS",
+          "options": [
+            "MEDIUM",
+            "STEP IN HARNESS"
+          ],
+          "price": 50.33,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682245373:1?ref=jarvis"
+        },
+        {
+          "id": 72058682278141,
+          "title": "LARGE / STEP IN & LEASH SET",
+          "options": [
+            "LARGE",
+            "STEP IN & LEASH SET"
+          ],
+          "price": 80.94,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682278141:1?ref=jarvis"
+        },
+        {
+          "id": 72058682310909,
+          "title": "LARGE / STEP IN HARNESS",
+          "options": [
+            "LARGE",
+            "STEP IN HARNESS"
+          ],
+          "price": 53.33,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682310909:1?ref=jarvis"
+        },
+        {
+          "id": 72058682343677,
+          "title": "XL / STEP IN & LEASH SET",
+          "options": [
+            "XL",
+            "STEP IN & LEASH SET"
+          ],
+          "price": 88.37,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682343677:1?ref=jarvis"
+        },
+        {
+          "id": 72058682376445,
+          "title": "XL / STEP IN HARNESS",
+          "options": [
+            "XL",
+            "STEP IN HARNESS"
+          ],
+          "price": 63.24,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682376445:1?ref=jarvis"
+        }
+      ]
+    },
+    {
+      "id": 15528859500797,
+      "handle": "rope-leash-light-grey",
+      "title": "Rope Leash - Light Grey",
+      "category": "walk",
+      "categoryName": "Harnesses, Leashes & Collars",
+      "price": 55.91,
+      "priceMin": 55.91,
+      "priceMax": 55.91,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": false,
+      "shipsFromUS": false,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/47831676600676_.pic.jpg?v=1795578955",
+      "summary": "Our Pawsome Rope Leashes will add a pop of color to any pets's wardrobe! Description: - Made with strong, 100% cotton rope and natural dye - Rope is hand-spliced and ends are…",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/rope-leash-light-grey",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683031805:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72058683031805,
+          "title": "Default Title",
+          "options": [],
+          "price": 55.91,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058683031805:1?ref=jarvis"
+        }
+      ]
+    },
+    {
+      "id": 15528859468029,
+      "handle": "rope-leash-forget-me-not",
+      "title": "Rope Leash - Forget-Me-Not",
+      "category": "walk",
+      "categoryName": "Harnesses, Leashes & Collars",
+      "price": 55.91,
+      "priceMin": 55.91,
+      "priceMax": 55.91,
+      "compareAtPrice": null,
+      "currency": "USD",
+      "available": false,
+      "shipsFromUS": false,
+      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/48211676662279_.pic.jpg?v=1795578955",
+      "summary": "Our Pawsome Rope Leashes will add a pop of color to any pets's wardrobe! Description: - Made with strong, 100% cotton rope and natural dye - Rope is hand-spliced and ends are…",
+      "productUrl": "https://hgbdzb-sn.myshopify.com/products/rope-leash-forget-me-not",
+      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682999037:1?ref=jarvis",
+      "variants": [
+        {
+          "id": 72058682999037,
+          "title": "Default Title",
+          "options": [],
+          "price": 55.91,
+          "compareAtPrice": null,
+          "available": false,
+          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682999037:1?ref=jarvis"
+        }
+      ]
+    },
+    {
       "id": 15528859369725,
       "handle": "cat-mom-hat-yellow",
       "title": "Cat Mom Hat - Yellow",
@@ -1864,7 +2199,7 @@
       "priceMax": 40.01,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/41451675980607_.pic.jpg?v=1795578954",
       "summary": "The cutest baseball cap, a must-have item for every season and daily! This CAT MOM lettering embroidered baseball cap is the perfect choice for everybody! Perfect for dog-walking,…",
@@ -1877,7 +2212,7 @@
           "options": [],
           "price": 40.01,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681852157:1?ref=jarvis"
         }
       ]
@@ -1912,81 +2247,6 @@
       ]
     },
     {
-      "id": 15528859304189,
-      "handle": "pawsome-dog-collar-23",
-      "title": "Pawsome Dog Collar - #23",
-      "category": "walk",
-      "categoryName": "Harnesses, Leashes & Collars",
-      "price": 38.01,
-      "priceMin": 38.01,
-      "priceMax": 38.01,
-      "compareAtPrice": null,
-      "currency": "USD",
-      "available": true,
-      "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/1511431F-55D6-43B5-B478-35143D071637.jpg?v=1795578955",
-      "summary": "Pawsome Pets New York Dog and cat collars Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/pawsome-dog-collar-23",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681884925:1?ref=jarvis",
-      "variants": [
-        {
-          "id": 72058681884925,
-          "title": "XS",
-          "options": [
-            "XS"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681884925:1?ref=jarvis"
-        },
-        {
-          "id": 72058681917693,
-          "title": "SMALL",
-          "options": [
-            "SMALL"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681917693:1?ref=jarvis"
-        },
-        {
-          "id": 72058681950461,
-          "title": "MEDIUM",
-          "options": [
-            "MEDIUM"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681950461:1?ref=jarvis"
-        },
-        {
-          "id": 72058681983229,
-          "title": "LARGE",
-          "options": [
-            "LARGE"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681983229:1?ref=jarvis"
-        },
-        {
-          "id": 72058682015997,
-          "title": "XL",
-          "options": [
-            "XL"
-          ],
-          "price": 38.01,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682015997:1?ref=jarvis"
-        }
-      ]
-    },
-    {
       "id": 15528859271421,
       "handle": "rope-leash-peacock-blue",
       "title": "Rope Leash - Peacock Blue",
@@ -1997,7 +2257,7 @@
       "priceMax": 55.91,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/46481676513064_.pic.jpg?v=1795578954",
       "summary": "Our Pawsome Rope Leashes will add a pop of color to any pets's wardrobe! Description: - Made with strong, 100% cotton rope and natural dye - Rope is hand-spliced and ends are…",
@@ -2010,7 +2270,7 @@
           "options": [],
           "price": 55.91,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681721085:1?ref=jarvis"
         }
       ]
@@ -2055,7 +2315,7 @@
       "priceMax": 55.91,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/46381676512469_.pic.jpg?v=1795578955",
       "summary": "Our Pawsome Rope Leashes will add a pop of color to any pets's wardrobe! Description: - Made with strong, 100% cotton rope and natural dye - Rope is hand-spliced and ends are…",
@@ -2068,148 +2328,8 @@
           "options": [],
           "price": 55.91,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681753853:1?ref=jarvis"
-        }
-      ]
-    },
-    {
-      "id": 15528859173117,
-      "handle": "step-in-harness-olive-green",
-      "title": "Step In Harness - Olive Green",
-      "category": "walk",
-      "categoryName": "Harnesses, Leashes & Collars",
-      "price": 52.33,
-      "priceMin": 40.32,
-      "priceMax": 88.37,
-      "compareAtPrice": null,
-      "currency": "USD",
-      "available": true,
-      "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/51001677277387_.pic.jpg?v=1795578954",
-      "summary": "Simple yet charming, this sweet dog harness is designed in a cute color and looks great on all the breeds.Our designers promised this harness would bring you and your loved pups…",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/step-in-harness-olive-green",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682081533:1?ref=jarvis",
-      "variants": [
-        {
-          "id": 72058682081533,
-          "title": "XS / STEP IN & LEASH SET",
-          "options": [
-            "XS",
-            "STEP IN & LEASH SET"
-          ],
-          "price": 52.33,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682081533:1?ref=jarvis"
-        },
-        {
-          "id": 72058682114301,
-          "title": "XS / STEP IN HARNESS",
-          "options": [
-            "XS",
-            "STEP IN HARNESS"
-          ],
-          "price": 40.32,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682114301:1?ref=jarvis"
-        },
-        {
-          "id": 72058682147069,
-          "title": "SMALL / STEP IN & LEASH SET",
-          "options": [
-            "SMALL",
-            "STEP IN & LEASH SET"
-          ],
-          "price": 60.34,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682147069:1?ref=jarvis"
-        },
-        {
-          "id": 72058682179837,
-          "title": "SMALL / STEP IN HARNESS",
-          "options": [
-            "SMALL",
-            "STEP IN HARNESS"
-          ],
-          "price": 43.02,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682179837:1?ref=jarvis"
-        },
-        {
-          "id": 72058682212605,
-          "title": "MEDIUM / STEP IN & LEASH SET",
-          "options": [
-            "MEDIUM",
-            "STEP IN & LEASH SET"
-          ],
-          "price": 64.34,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682212605:1?ref=jarvis"
-        },
-        {
-          "id": 72058682245373,
-          "title": "MEDIUM / STEP IN HARNESS",
-          "options": [
-            "MEDIUM",
-            "STEP IN HARNESS"
-          ],
-          "price": 50.33,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682245373:1?ref=jarvis"
-        },
-        {
-          "id": 72058682278141,
-          "title": "LARGE / STEP IN & LEASH SET",
-          "options": [
-            "LARGE",
-            "STEP IN & LEASH SET"
-          ],
-          "price": 80.94,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682278141:1?ref=jarvis"
-        },
-        {
-          "id": 72058682310909,
-          "title": "LARGE / STEP IN HARNESS",
-          "options": [
-            "LARGE",
-            "STEP IN HARNESS"
-          ],
-          "price": 53.33,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682310909:1?ref=jarvis"
-        },
-        {
-          "id": 72058682343677,
-          "title": "XL / STEP IN & LEASH SET",
-          "options": [
-            "XL",
-            "STEP IN & LEASH SET"
-          ],
-          "price": 88.37,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682343677:1?ref=jarvis"
-        },
-        {
-          "id": 72058682376445,
-          "title": "XL / STEP IN HARNESS",
-          "options": [
-            "XL",
-            "STEP IN HARNESS"
-          ],
-          "price": 63.24,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058682376445:1?ref=jarvis"
         }
       ]
     },
@@ -2224,7 +2344,7 @@
       "priceMax": 55.91,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/46521676513367_.pic.jpg?v=1795578954",
       "summary": "Our Pawsome Rope Leashes will add a pop of color to any pets's wardrobe! Description: - Made with strong, 100% cotton rope and natural dye - Rope is hand-spliced and ends are…",
@@ -2237,37 +2357,8 @@
           "options": [],
           "price": 55.91,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681688317:1?ref=jarvis"
-        }
-      ]
-    },
-    {
-      "id": 15528859107581,
-      "handle": "waste-bag-holder-oh-my-bee",
-      "title": "Waste Bag Holder-Oh My Bee",
-      "category": "walk",
-      "categoryName": "Harnesses, Leashes & Collars",
-      "price": 23,
-      "priceMin": 23,
-      "priceMax": 23,
-      "compareAtPrice": null,
-      "currency": "USD",
-      "available": true,
-      "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/28451661291631_.pic.jpg?v=1795578954",
-      "summary": "Heavyweight neoprene material Includes one standard waste bag roll Black clasp to clip onto your leash or bag Small zipper pull Measures 3\" x 2.5\" x 2\" Spot clean with soap and…",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/waste-bag-holder-oh-my-bee",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681786621:1?ref=jarvis",
-      "variants": [
-        {
-          "id": 72058681786621,
-          "title": "Default Title",
-          "options": [],
-          "price": 23,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681786621:1?ref=jarvis"
         }
       ]
     },
@@ -2282,7 +2373,7 @@
       "priceMax": 30,
       "compareAtPrice": null,
       "currency": "USD",
-      "available": true,
+      "available": false,
       "shipsFromUS": false,
       "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/42511676065826_.pic.jpg?v=1795578954",
       "summary": "Fully Adjustable Collar Made out of nylon webbing with quick use buckle Spot clean with soap and water. Hang to dry.",
@@ -2297,7 +2388,7 @@
           ],
           "price": 30,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681622781:1?ref=jarvis"
         },
         {
@@ -2308,37 +2399,8 @@
           ],
           "price": 30,
           "compareAtPrice": null,
-          "available": true,
+          "available": false,
           "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681655549:1?ref=jarvis"
-        }
-      ]
-    },
-    {
-      "id": 15528859009277,
-      "handle": "rope-leash-larkspur",
-      "title": "Rope Leash - Larkspur",
-      "category": "walk",
-      "categoryName": "Harnesses, Leashes & Collars",
-      "price": 55.91,
-      "priceMin": 55.91,
-      "priceMax": 55.91,
-      "compareAtPrice": null,
-      "currency": "USD",
-      "available": true,
-      "shipsFromUS": false,
-      "image": "https://cdn.shopify.com/s/files/1/0840/5090/3293/files/47991676652515_.pic.jpg?v=1795578954",
-      "summary": "Our Pawsome Rope Leashes will add a pop of color to any pets's wardrobe! Description: - Made with strong, 100% cotton rope and natural dye - Rope is hand-spliced and ends are…",
-      "productUrl": "https://hgbdzb-sn.myshopify.com/products/rope-leash-larkspur",
-      "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681590013:1?ref=jarvis",
-      "variants": [
-        {
-          "id": 72058681590013,
-          "title": "Default Title",
-          "options": [],
-          "price": 55.91,
-          "compareAtPrice": null,
-          "available": true,
-          "cartUrl": "https://hgbdzb-sn.myshopify.com/cart/72058681590013:1?ref=jarvis"
         }
       ]
     },
