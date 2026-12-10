@@ -135,7 +135,7 @@ export function writeApi(root = ROOT, { check = false } = {}) {
   for (const [name, doc] of Object.entries(docs)) {
     const file = path.join(outDir, name + ".json");
     const text = stringify(doc);
-    const current = fs.existsSync(file) ? fs.readFileSync(file, "utf8") : null;
+    const current = fs.existsSync(file) ? fs.readFileSync(file, "utf8").replace(/\r\n/g, "\n") : null; // ignore Windows line endings
     if (current !== text) {
       stale.push(name + ".json");
       if (!check) { fs.mkdirSync(outDir, { recursive: true }); fs.writeFileSync(file, text); }
