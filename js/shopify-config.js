@@ -89,7 +89,7 @@ window.BNG_CONFIG = Object.freeze({
    *  you just like the Contact page on your Shopify site. */
   contact: {
     widget: true,
-    email: "mclaughlinpatrick433@gmail.com",
+    email: "pmclaughlin729@gmail.com",
     shopifyContactForm: true
   },
 
