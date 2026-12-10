@@ -9,7 +9,7 @@ compatibility_date = "2026-12-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "barksandgoods-orders"
-database_id = "00000000-0000-0000-0000-000000000000"   # PLACEHOLDER: replaced with the id from "npx wrangler d1 create barksandgoods-orders"
+database_id = "03bc2139-e546-42ac-809d-eeccc134b946"
 
 [vars]
 # Plain (non-secret) settings. See CHECKOUT-SETUP.md.
