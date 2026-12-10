@@ -9,7 +9,7 @@
  * Two checkout modes, chosen automatically:
  *  1. Zero-config (default): the cart lives in localStorage and checkout
  *     opens a Shopify cart permalink, e.g.
- *       https://barksandgoods.com/cart/123:2,456:1?ref=custom_storefront
+ *       https://hgbdzb-sn.myshopify.com/cart/123:2,456:1?ref=custom_storefront
  *     Shopify builds a fresh cart with those exact variants and sends
  *     the shopper to the real Shopify checkout.
  *  2. Storefront API (when BNG_CONFIG.storefrontAccessToken is set):

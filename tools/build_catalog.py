@@ -7,7 +7,7 @@ storefront works even when index.html is opened straight from disk).
 
 Two input formats are supported:
   1. Public storefront feed (default):  python tools/build_catalog.py
-     -> downloads https://barksandgoods.com/products.json (all pages)
+     -> downloads https://hgbdzb-sn.myshopify.com/products.json (all pages)
   2. Saved file:  python tools/build_catalog.py --from-file products.json
      (either a saved /products.json response, or an Admin GraphQL export)
 
@@ -27,7 +27,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "js" / "products-data.js"
-STORE = "https://barksandgoods.com"
+STORE = "https://hgbdzb-sn.myshopify.com"
 
 # ---------------------------------------------------------------- categories
 # First matching rule wins. Each rule: (category id, regex on "title | type | tags").

@@ -10,8 +10,8 @@
  * prices/stock and Shopify-managed carts.
  */
 window.BNG_CONFIG = Object.freeze({
-  /** Your customer-facing store domain (where checkout happens). */
-  storeDomain: "barksandgoods.com",
+  /** Shopify domain for product pages, cart and checkout. Keep this on the permanent myshopify.com address so checkout keeps working when barksandgoods.com points at this custom storefront. */
+  storeDomain: "hgbdzb-sn.myshopify.com",
 
   /** Your permanent Shopify domain (used for the Storefront API). */
   myshopifyDomain: "hgbdzb-sn.myshopify.com",

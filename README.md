@@ -53,7 +53,7 @@ Webpage-barksandgoods/
 ### Mode 1: works right now (no setup)
 - The cart is saved in the shopper's browser under the name `barksandgoods_cart_v1`, so it survives page refreshes.
 - **Checkout** builds a Shopify *cart permalink* like:
-  `https://barksandgoods.com/cart/72020577911037:2,72058683556093:1?ref=custom_storefront&note=...`
+  `https://hgbdzb-sn.myshopify.com/cart/72020577911037:2,72058683556093:1?ref=custom_storefront&note=...`
   Shopify turns that into a fresh cart with those exact variants and quantities and opens your checkout.
   The cart's **order note** goes along, and it shows up on the order in Shopify admin.
 - **Buy Now** (in Quick View) does the same for a single item.
@@ -135,7 +135,7 @@ When you add products or change prices in Shopify, update the snapshot:
 - Double-click `tools\refresh-catalog.bat` (needs Python, free from python.org), **or**
 - Run `python tools/build_catalog.py` in this folder.
 
-If your store's bot protection blocks the download, open `https://barksandgoods.com/products.json?limit=250` in
+If your store's bot protection blocks the download, open `https://hgbdzb-sn.myshopify.com/products.json?limit=250` in
 your browser, save the page as `products.json` in this folder, then run:
 `python tools/build_catalog.py --from-file products.json`
 

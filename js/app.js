@@ -329,7 +329,7 @@
           <span>${icon("truck")} Free U.S. standard shipping on orders $70+</span>
           <span>${icon("return")} 30-day returns with a free return label</span>
         </div>
-        <a class="qv-link" href="${esc(Shop.productUrl(p.handle))}" target="_blank" rel="noopener">View on barksandgoods.com ${icon("external")}</a>
+        <a class="qv-link" href="${esc(Shop.productUrl(p.handle))}" target="_blank" rel="noopener">View on our Shopify store ${icon("external")}</a>
         ${p.descriptionHtml ? `<div class="qv-desc">${p.descriptionHtml}</div>` : ""}
       </div>`;
   }
