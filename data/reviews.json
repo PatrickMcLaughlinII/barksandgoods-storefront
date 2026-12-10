@@ -1,0 +1,11 @@
+{
+  "_howTo": [
+    "Real customer reviews only. Add one {...} block per review inside the reviews list, separated by commas.",
+    "product = the product's handle (the end of its link, e.g. rope-leash-natural).",
+    "rating = 1 to 5. name, title, body = text. date = YYYY-MM-DD. verified = true if they bought it.",
+    "Example (copy, then change every value):",
+    "{ \"product\": \"rope-leash-natural\", \"name\": \"Sam\", \"rating\": 5, \"title\": \"Great leash\", \"body\": \"Soft and strong.\", \"date\": \"2026-12-01\", \"verified\": true }",
+    "Check your edit at https://jsonlint.com if reviews stop showing."
+  ],
+  "reviews": []
+}

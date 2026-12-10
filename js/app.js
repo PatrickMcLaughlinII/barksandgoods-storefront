@@ -160,6 +160,7 @@
       <div class="card__body">
         <span class="card__cat">${esc(catName(p.category))}</span>
         <button class="card__title" type="button" data-qv="${esc(p.handle)}">${esc(p.title)}</button>
+        <span class="card__stars" data-stars-for="${esc(p.handle)}" hidden></span>
         <div class="price">
           ${r.min !== r.max ? '<span class="price__from">From</span>' : ""}
           <span class="price__now">${money(r.min)}</span>
@@ -331,6 +332,7 @@
         </div>
         <a class="qv-link" href="${esc(Shop.productUrl(p.handle))}" target="_blank" rel="noopener">View on our Shopify store ${icon("external")}</a>
         ${p.descriptionHtml ? `<div class="qv-desc">${p.descriptionHtml}</div>` : ""}
+        <section class="reviews" data-reviews-for="${esc(p.handle)}" aria-label="Customer reviews" hidden></section>
       </div>`;
   }
 
