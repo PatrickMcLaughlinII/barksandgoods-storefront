@@ -1,0 +1,40 @@
+{
+  "name": "Barks & Goods public API",
+  "description": "Read-only JSON for AI assistants (such as Jarvis). Dog beds, harnesses, crates, treats and more, sold through Shopify checkout.",
+  "version": 1,
+  "generatedAt": "2026-12-04T02:16:54+00:00",
+  "site": "https://barksandgoods.com",
+  "checkoutDomain": "hgbdzb-sn.myshopify.com",
+  "docs": "https://barksandgoods.com/api/README.md",
+  "endpoints": [
+    {
+      "path": "/api/products.json",
+      "method": "GET",
+      "auth": "none",
+      "description": "All buyable products with price, compare-at price, stock, image, product URL and a ready-made cart URL."
+    },
+    {
+      "path": "/api/pending.json",
+      "method": "GET",
+      "auth": "none",
+      "description": "Coming-soon items that are not buyable yet."
+    },
+    {
+      "path": "/api/index.json",
+      "method": "GET",
+      "auth": "none",
+      "description": "This list."
+    },
+    {
+      "path": "/api/order-status",
+      "method": "POST",
+      "auth": "Bearer JARVIS_API_KEY",
+      "description": "Order status by order number and email. Returns payment, fulfillment and tracking status only.",
+      "body": {
+        "orderNumber": "1001",
+        "email": "customer@example.com"
+      }
+    }
+  ],
+  "cartLinkFormat": "https://hgbdzb-sn.myshopify.com/cart/{variantId}:{quantity}[,{variantId}:{quantity}...]"
+}
