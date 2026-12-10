@@ -18,7 +18,14 @@
  *   JARVIS_ALLOWED_ORIGIN   optional CORS origin, default "*" (safe: the key is still required)
  *
  * The same handler runs on Render via server/render-server.mjs.
+ *
+ * CUSTOM CHECKOUT ORDERS (BG-10001 style, stored in the D1 database "DB"):
+ *  - Public mode (no Authorization header, DB connected): the order-status page sends
+ *    { orderNumber, email }. Both must match; otherwise the same generic "not found" answer.
+ *    Returns status, items (names and quantities only) and tracking. Never the address or phone.
+ *  - Jarvis mode (Bearer JARVIS_API_KEY): BG- numbers are read from D1, other numbers from Shopify.
  */
+import { lookupPublicStatus } from "../lib/orders.js";
 
 const DEFAULT_STORE = "hgbdzb-sn.myshopify.com";
 const DEFAULT_VERSION = "2026-10";
@@ -130,6 +137,21 @@ export async function handleOrderStatus(request, env = {}, fetchImpl = fetch) {
   if (method === "OPTIONS") return new Response(null, { status: 204, headers: corsHeaders(env) });
   if (method !== "GET" && method !== "POST") return json(405, { error: "method_not_allowed" }, env);
 
+  const isBg = (n) => /^BG-\d+$/i.test(String(n || "").trim().replace(/^#/, ""));
+  const readInput = async () => {
+    if (method === "POST") { try { return { ok: true, input: await request.json() }; } catch { return { ok: false }; } }
+    const u = new URL(request.url);
+    return { ok: true, input: { orderNumber: u.searchParams.get("orderNumber") || u.searchParams.get("order"), email: u.searchParams.get("email") } };
+  };
+
+  // Public mode for the customer order-status page (custom checkout orders only).
+  if (!request.headers.get("Authorization") && env.DB) {
+    const r = await readInput();
+    if (!r.ok) return json(400, { error: "bad_request", message: "Send JSON: {\"orderNumber\":\"BG-10001\",\"email\":\"...\"}" }, env);
+    const out = await lookupPublicStatus(env.DB, r.input && r.input.orderNumber, r.input && r.input.email);
+    return json(out.status, out.body, env);
+  }
+
   if (!env.JARVIS_API_KEY) return json(503, { error: "not_configured", message: "JARVIS_API_KEY is not set on the server." }, env);
   const auth = request.headers.get("Authorization") || "";
   const m = auth.match(/^Bearer\s+(.+)$/i);
@@ -150,6 +172,12 @@ export async function handleOrderStatus(request, env = {}, fetchImpl = fetch) {
   const orderNumber = normalizeOrderNumber(input && input.orderNumber);
   const email = normalizeEmail(input && input.email);
   if (!orderNumber || !email) return json(400, { error: "bad_request", message: "orderNumber and a valid email are both required." }, env);
+
+  // Custom checkout order: answer from our own database.
+  if (isBg(orderNumber) && env.DB) {
+    const out = await lookupPublicStatus(env.DB, orderNumber, email);
+    return json(out.status, out.body, env);
+  }
 
   const shop = env.SHOPIFY_STORE_DOMAIN || DEFAULT_STORE;
   const version = env.SHOPIFY_API_VERSION || DEFAULT_VERSION;

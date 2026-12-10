@@ -1,0 +1,19 @@
+# Cloudflare Pages settings for the custom storefront (used by "npx wrangler pages dev" and "pages deploy").
+# NOTE: once this file is used for a deploy, the variables and the D1 binding below are what the live
+# site uses; secrets (ADMIN_TOKEN, CJ_API_KEY, STRIPE_*, BANK_*, RESEND_API_KEY...) are set separately
+# with "npx wrangler pages secret put NAME --project-name barksandgoods" and are never in this file.
+name = "barksandgoods"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "barksandgoods-orders"
+database_id = "00000000-0000-0000-0000-000000000000"   # PLACEHOLDER: replaced with the id from "npx wrangler d1 create barksandgoods-orders"
+
+[vars]
+# Plain (non-secret) settings. See CHECKOUT-SETUP.md.
+CJ_DRY_RUN = "false"          # false = paid orders are really created in CJ
+CJ_AUTO_PAY = "false"         # false = CJ orders wait for you to pay them in the CJ dashboard
+SEND_UNPAID_TO_CJ = "false"   # false = Venmo/Cash App/PayPal/bank orders go to CJ only after you click "Mark paid"
+ALERT_EMAIL_TO = "pmclaughlin729@gmail.com"

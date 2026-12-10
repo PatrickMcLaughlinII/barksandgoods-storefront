@@ -1,7 +1,28 @@
 {
   "version": 1,
   "include": [
-    "/api/order-status"
+    "/api/order-status",
+    "/api/orders",
+    "/api/order-confirmation",
+    "/api/checkout-config",
+    "/api/stripe-webhook",
+    "/api/sync-tracking",
+    "/api/admin/*",
+    "/.dev.vars*",
+    "/.env*",
+    "/.cj-api-key*",
+    "/.admin-token*",
+    "/.git/*",
+    "/.wrangler/*",
+    "/wrangler.toml",
+    "/CHECKOUT-SETUP.md",
+    "/tools/*",
+    "/tests/*",
+    "/server/*",
+    "/db/*",
+    "/logs/*",
+    "/functions/*",
+    "/data/cj-variant-map.json"
   ],
   "exclude": []
 }
