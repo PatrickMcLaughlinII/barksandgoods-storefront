@@ -41,7 +41,7 @@ window.BNG_CONFIG = Object.freeze({
    *             Functions + database (see CHECKOUT-SETUP.md).
    *  "shopify": the original behavior: checkout on your Shopify store (cart permalinks).
    *  Switch back to "shopify" any time; nothing else needs changing. */
-  checkoutMode: "custom",
+  checkoutMode: "shopify",
 
   /** Referral code attached to cart-permalink checkouts. Shows up as a
    *  referral code in the order's Conversion summary in Shopify admin. */
