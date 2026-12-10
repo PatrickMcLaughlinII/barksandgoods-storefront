@@ -1,20 +1,20 @@
 {
-  "_help": "Fill in vid (CJ variant id) or sku (CJ variant SKU) for each site variant. Then run: node tools/build_server_catalog.mjs",
+  "_help": "Fill in vid (CJ variant id) or sku (CJ variant SKU) for each site variant. The CJ SKUs were copied (read-only) from the Shopify variants, where the CJ app put them. Then run: node tools/build_server_catalog.mjs",
   "variants": {
     "72132965138685": {
       "product": "Seedshub Pet Hair Removing and Deodorizing Laundry Pods / All Washer Types",
       "vid": "",
-      "sku": ""
+      "sku": "CJYS37054660001"
     },
     "72132959338749": {
       "product": "43.3-Inch Farmhouse Dog Crate Furniture with Rotating Food Bowls / White and Brown",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU27788610001"
     },
     "72132950163709": {
       "product": "43.3-Inch Dog Crate Furniture with 2 Storage Drawers / White and Brown",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU27788600001"
     },
     "72089700237565": {
       "product": "Happy Tummy Pumpkin Ginger Probiotic Dog Treats | Made in USA / 20 lbs",
@@ -279,7 +279,7 @@
     "72077975748861": {
       "product": "DIY Indoor Pet Playpen House - 3 Doors, 3 Layers, for Kittens, Puppies & Rabbits / Black",
       "vid": "",
-      "sku": ""
+      "sku": "CJHC235646001AZ"
     },
     "72074246324477": {
       "product": "Peanut Butter & Honey Oat Pies Soft — White Label Dog Treat Packs / 1 lb",
@@ -689,2387 +689,2387 @@
     "72041647538429": {
       "product": "Pet Blanket Mat for Dogs and Cats / Cute cat / L70x55",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Cute cat-L70x55"
     },
     "72041647571197": {
       "product": "Pet Blanket Mat for Dogs and Cats / Beige starry sky / L70x55",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Beige starry sky-L70x55"
     },
     "72041647603965": {
       "product": "Pet Blanket Mat for Dogs and Cats / Blue starry sky / 50x80",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Blue starry sky-50x80"
     },
     "72041647636733": {
       "product": "Pet Blanket Mat for Dogs and Cats / Beige starry sky / XL100x75",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Beige starry sky-XL100x75"
     },
     "72041647669501": {
       "product": "Pet Blanket Mat for Dogs and Cats / Blue starry sky / 80x100",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Blue starry sky-80x100"
     },
     "72041647702269": {
       "product": "Pet Blanket Mat for Dogs and Cats / Geometric patterns / M55x45",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Geometric patterns-M55x45"
     },
     "72041647735037": {
       "product": "Pet Blanket Mat for Dogs and Cats / Blue starry sky / 50x40",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Blue starry sky-50x40"
     },
     "72041647767805": {
       "product": "Pet Blanket Mat for Dogs and Cats / Blue starry sky / 50x50",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Blue starry sky-50x50"
     },
     "72041647800573": {
       "product": "Pet Blanket Mat for Dogs and Cats / Geometric patterns / S50x30",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Geometric patterns-S50x30"
     },
     "72041647833341": {
       "product": "Pet Blanket Mat for Dogs and Cats / Blue bone / XL100x75",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Blue bone-XL100x75"
     },
     "72041647866109": {
       "product": "Pet Blanket Mat for Dogs and Cats / Geometric patterns / 100x75",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Geometric patterns-100x75"
     },
     "72041647898877": {
       "product": "Pet Blanket Mat for Dogs and Cats / Geometric patterns / L70x55",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Geometric patterns-L70x55"
     },
     "72041647931645": {
       "product": "Pet Blanket Mat for Dogs and Cats / Pink starry sky / M55x45",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Pink starry sky-M55x45"
     },
     "72041647964413": {
       "product": "Pet Blanket Mat for Dogs and Cats / Cute cat / S50x30",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Cute cat-S50x30"
     },
     "72041647997181": {
       "product": "Pet Blanket Mat for Dogs and Cats / Dark GY starry sky / M55x45",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Dark GY starry sky-M55x45"
     },
     "72041648029949": {
       "product": "Pet Blanket Mat for Dogs and Cats / Blue bone / L70x55",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Blue bone-L70x55"
     },
     "72041648062717": {
       "product": "Pet Blanket Mat for Dogs and Cats / Cute cat / M55x45",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Cute cat-M55x45"
     },
     "72041648095485": {
       "product": "Pet Blanket Mat for Dogs and Cats / Pink starry sky / S50x30",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Pink starry sky-S50x30"
     },
     "72041648128253": {
       "product": "Pet Blanket Mat for Dogs and Cats / Cute cat / XL100x75",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Cute cat-XL100x75"
     },
     "72041648161021": {
       "product": "Pet Blanket Mat for Dogs and Cats / Blue bone / S50x30",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Blue bone-S50x30"
     },
     "72041648193789": {
       "product": "Pet Blanket Mat for Dogs and Cats / Blue bone / M55x45",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Blue bone-M55x45"
     },
     "72041648226557": {
       "product": "Pet Blanket Mat for Dogs and Cats / Beige starry sky / S50x30",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Beige starry sky-S50x30"
     },
     "72041648259325": {
       "product": "Pet Blanket Mat for Dogs and Cats / Blue starry sky / 30x40",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Blue starry sky-30x40"
     },
     "72041648292093": {
       "product": "Pet Blanket Mat for Dogs and Cats / Dark GY starry sky / S50x30",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Dark GY starry sky-S50x30"
     },
     "72041648324861": {
       "product": "Pet Blanket Mat for Dogs and Cats / Dark GY starry sky / L70x55",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Dark GY starry sky-L70x55"
     },
     "72041648357629": {
       "product": "Pet Blanket Mat for Dogs and Cats / Pink starry sky / XL100x75",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Pink starry sky-XL100x75"
     },
     "72041648390397": {
       "product": "Pet Blanket Mat for Dogs and Cats / Beige starry sky / M55x45",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Beige starry sky-M55x45"
     },
     "72041648423165": {
       "product": "Pet Blanket Mat for Dogs and Cats / Pink starry sky / L70x55",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Pink starry sky-L70x55"
     },
     "72041648455933": {
       "product": "Pet Blanket Mat for Dogs and Cats / Dark GY starry sky / 100x75",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00331-Dark GY starry sky-100x75"
     },
     "72041644753149": {
       "product": "Round-Handle Pet Grooming Comb for Dogs and Cats / Blue",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02609-Blue"
     },
     "72041644785917": {
       "product": "Round-Handle Pet Grooming Comb for Dogs and Cats / Blue Grey",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02609-Blue Grey"
     },
     "72041644818685": {
       "product": "Round-Handle Pet Grooming Comb for Dogs and Cats / Blue Pink",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02609-Blue Pink"
     },
     "72041644851453": {
       "product": "Round-Handle Pet Grooming Comb for Dogs and Cats / Pink Grey",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02609-Pink Grey"
     },
     "72041644884221": {
       "product": "Round-Handle Pet Grooming Comb for Dogs and Cats / 3-Color Set",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02609-3color set"
     },
     "72041644916989": {
       "product": "Round-Handle Pet Grooming Comb for Dogs and Cats / Grey",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02609-Grey"
     },
     "72041644949757": {
       "product": "Round-Handle Pet Grooming Comb for Dogs and Cats / Pink",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02609-Pink"
     },
     "72041644228861": {
       "product": "Pet Dental Powder / 1 Bottle",
       "vid": "",
-      "sku": ""
+      "sku": "CJHP240433401AZ"
     },
     "72041644261629": {
       "product": "Pet Dental Powder / 2 Bottles",
       "vid": "",
-      "sku": ""
+      "sku": "CJHP240433402BY"
     },
     "72039210287357": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Blue / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652101AZ"
     },
     "72039210320125": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Blue / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652102BY"
     },
     "72039210352893": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Red / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652103CX"
     },
     "72039210385661": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Red / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652104DW"
     },
     "72039210418429": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Blue / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652105EV"
     },
     "72039210451197": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Red / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652106FU"
     },
     "72039210483965": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Blue set / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652108HS"
     },
     "72039210516733": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Blue set1 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652110JQ"
     },
     "72039210549501": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Red set / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652113MN"
     },
     "72039210582269": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Blue set2 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652116PK"
     },
     "72039210615037": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Red set1 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652119SH"
     },
     "72039210647805": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Blue set3 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652122VE"
     },
     "72039210680573": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Red set2 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652125YB"
     },
     "72039210713341": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Blue set4 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652128BY"
     },
     "72039210746109": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Red set3 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652131EV"
     },
     "72039210778877": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Blue set5 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652134HS"
     },
     "72039210811645": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Red set4 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652137KP"
     },
     "72039210844413": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Blue set6 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652140NM"
     },
     "72039210877181": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / Red set5 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652143QJ"
     },
     "72039210909949": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / 5pcs set2 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652146TG"
     },
     "72039210942717": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / 5pcs set2 / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652147UF"
     },
     "72039210975485": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / 5pcs set2 / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652148VE"
     },
     "72039211008253": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / 5pcs set1 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652149WD"
     },
     "72039211041021": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / 5pcs set1 / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652150XC"
     },
     "72039211073789": {
       "product": "Ice Silk Cooling Pad for Dogs and Cats / 5pcs set1 / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT100652151YB"
     },
     "72039204520189": {
       "product": "Turtleneck Dog Shirt / Pink / XXL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Pink-XXL"
     },
     "72039204552957": {
       "product": "Turtleneck Dog Shirt / Pink / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Pink-S"
     },
     "72039204585725": {
       "product": "Turtleneck Dog Shirt / Yellow / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Yellow-XL"
     },
     "72039204618493": {
       "product": "Turtleneck Dog Shirt / Yellow / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Yellow-L"
     },
     "72039204651261": {
       "product": "Turtleneck Dog Shirt / Green / XXS",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Green-XXS"
     },
     "72039204684029": {
       "product": "Turtleneck Dog Shirt / Green / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Green-M"
     },
     "72039204716797": {
       "product": "Turtleneck Dog Shirt / Yellow / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Yellow-XS"
     },
     "72039204749565": {
       "product": "Turtleneck Dog Shirt / Pink / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Pink-XS"
     },
     "72039204782333": {
       "product": "Turtleneck Dog Shirt / Pink / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Pink-M"
     },
     "72039204815101": {
       "product": "Turtleneck Dog Shirt / Green / 3XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Green-3XL"
     },
     "72039204847869": {
       "product": "Turtleneck Dog Shirt / Pink / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Pink-XL"
     },
     "72039204880637": {
       "product": "Turtleneck Dog Shirt / Green / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Green-S"
     },
     "72039204913405": {
       "product": "Turtleneck Dog Shirt / Pink / 3XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Pink-3XL"
     },
     "72039204946173": {
       "product": "Turtleneck Dog Shirt / Green / XXL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Green-XXL"
     },
     "72039204978941": {
       "product": "Turtleneck Dog Shirt / Yellow / XXS",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Yellow-XXS"
     },
     "72039205011709": {
       "product": "Turtleneck Dog Shirt / Green / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Green-XS"
     },
     "72039205044477": {
       "product": "Turtleneck Dog Shirt / Yellow / XXL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Yellow-XXL"
     },
     "72039205077245": {
       "product": "Turtleneck Dog Shirt / Green / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Green-XL"
     },
     "72039205110013": {
       "product": "Turtleneck Dog Shirt / Yellow / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Yellow-S"
     },
     "72039205142781": {
       "product": "Turtleneck Dog Shirt / Green / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Green-L"
     },
     "72039205175549": {
       "product": "Turtleneck Dog Shirt / Pink / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Pink-L"
     },
     "72039205208317": {
       "product": "Turtleneck Dog Shirt / Yellow / 3XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Yellow-3XL"
     },
     "72039205241085": {
       "product": "Turtleneck Dog Shirt / Yellow / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Yellow-M"
     },
     "72039205273853": {
       "product": "Turtleneck Dog Shirt / Pink / XXS",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00302-Pink-XXS"
     },
     "72039203733757": {
       "product": "Labrador Dog Muzzle / Black / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256601AZ"
     },
     "72039203766525": {
       "product": "Labrador Dog Muzzle / Black / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256602BY"
     },
     "72039203799293": {
       "product": "Labrador Dog Muzzle / Black / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256603CX"
     },
     "72039203832061": {
       "product": "Labrador Dog Muzzle / Black / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256604DW"
     },
     "72039203864829": {
       "product": "Labrador Dog Muzzle / Black / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256605EV"
     },
     "72039203897597": {
       "product": "Labrador Dog Muzzle / Black / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256606FU"
     },
     "72039203930365": {
       "product": "Labrador Dog Muzzle / Red / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256607GT"
     },
     "72039203963133": {
       "product": "Labrador Dog Muzzle / Red / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256608HS"
     },
     "72039203995901": {
       "product": "Labrador Dog Muzzle / Red / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256609IR"
     },
     "72039204028669": {
       "product": "Labrador Dog Muzzle / Red / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256610JQ"
     },
     "72039204061437": {
       "product": "Labrador Dog Muzzle / Red / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256611KP"
     },
     "72039204094205": {
       "product": "Labrador Dog Muzzle / Red / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256612LO"
     },
     "72039204126973": {
       "product": "Labrador Dog Muzzle / Orange / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256613MN"
     },
     "72039204159741": {
       "product": "Labrador Dog Muzzle / Orange / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256614NM"
     },
     "72039204192509": {
       "product": "Labrador Dog Muzzle / Orange / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256615OL"
     },
     "72039204225277": {
       "product": "Labrador Dog Muzzle / Orange / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256616PK"
     },
     "72039204258045": {
       "product": "Labrador Dog Muzzle / Orange / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256617QJ"
     },
     "72039204290813": {
       "product": "Labrador Dog Muzzle / Orange / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256618RI"
     },
     "72039204323581": {
       "product": "Labrador Dog Muzzle / Grey / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256619SH"
     },
     "72039204356349": {
       "product": "Labrador Dog Muzzle / Grey / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256620TG"
     },
     "72039204389117": {
       "product": "Labrador Dog Muzzle / Grey / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256621UF"
     },
     "72039204421885": {
       "product": "Labrador Dog Muzzle / Grey / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256622VE"
     },
     "72039204454653": {
       "product": "Labrador Dog Muzzle / Grey / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256623WD"
     },
     "72039204487421": {
       "product": "Labrador Dog Muzzle / Grey / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY142256624XC"
     },
     "72039199146237": {
       "product": "Dog Poop Bag Dispenser and Storage Box / Black / Box and 100Rolls",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY01667-Black-Box and 100Rolls"
     },
     "72039199179005": {
       "product": "Dog Poop Bag Dispenser and Storage Box / Black / Distributor",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY01667-Black-Distributor"
     },
     "72039199211773": {
       "product": "Dog Poop Bag Dispenser and Storage Box / Black / 20 Rolls",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY01667-Black-20 Rolls"
     },
     "72039199244541": {
       "product": "Dog Poop Bag Dispenser and Storage Box / Black / One Set",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY01667-Black-One Set"
     },
     "72039198654717": {
       "product": "Nylon Anti-Grind Dog Leash Collar / Green / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGX00546-Green-L"
     },
     "72039198687485": {
       "product": "Nylon Anti-Grind Dog Leash Collar / Green / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGX00546-Green-XL"
     },
     "72039198720253": {
       "product": "Nylon Anti-Grind Dog Leash Collar / Brown / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGX00546-Brown-L"
     },
     "72039198753021": {
       "product": "Nylon Anti-Grind Dog Leash Collar / Black / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGX00546-Black-L"
     },
     "72039198785789": {
       "product": "Nylon Anti-Grind Dog Leash Collar / Black / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGX00546-Black-XL"
     },
     "72039198818557": {
       "product": "Nylon Anti-Grind Dog Leash Collar / Black / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGX00546-Black-M"
     },
     "72039198851325": {
       "product": "Nylon Anti-Grind Dog Leash Collar / Green / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGX00546-Green-M"
     },
     "72039198884093": {
       "product": "Nylon Anti-Grind Dog Leash Collar / Brown / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGX00546-Brown-XL"
     },
     "72039198916861": {
       "product": "Nylon Anti-Grind Dog Leash Collar / Brown / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGX00546-Brown-M"
     },
     "72039198163197": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Blue / Small",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563101AZ"
     },
     "72039198195965": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Black / Small",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563103CX"
     },
     "72039198228733": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Black / Large",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563104DW"
     },
     "72039198261501": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Green / Small",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563105EV"
     },
     "72039198294269": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Green / Large",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563106FU"
     },
     "72039198327037": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Grey / Small",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563107GT"
     },
     "72039198359805": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Grey / Large",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563108HS"
     },
     "72039198392573": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Pink / Small",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563109IR"
     },
     "72039198425341": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Pink / Large",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563110JQ"
     },
     "72039198458109": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Cream color / Small",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563111KP"
     },
     "72039198490877": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Cream color / Large",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563112LO"
     },
     "72039198523645": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Beige / Small",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563113MN"
     },
     "72039198556413": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Beige / Large",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563114NM"
     },
     "72039198589181": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Yellow / Small",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563115OL"
     },
     "72039198621949": {
       "product": "Waterproof Silicone Dog and Cat Placemat / Yellow / Large",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY110563116PK"
     },
     "72039196885245": {
       "product": "Pet Eye Wipes for Dogs and Cats / 1pcs",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY212943901AZ"
     },
     "72039196852477": {
       "product": "3-Step Dog Stairs / Black",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY168066601AZ"
     },
     "72039196655869": {
       "product": "Pet Training Dog Collar / Red",
       "vid": "",
-      "sku": ""
+      "sku": "CJPC222033901AZ"
     },
     "72039196688637": {
       "product": "Pet Training Dog Collar / Yellow",
       "vid": "",
-      "sku": ""
+      "sku": "CJPC222033902BY"
     },
     "72039190331645": {
       "product": "2-Pack Adjustable Dog Car Seat Belt / Black / 2Pc",
       "vid": "",
-      "sku": ""
+      "sku": "CJPL243566501AZ"
     },
     "72039189741821": {
       "product": "Spring and Summer Dog Clothes / Yellow / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD229169801AZ"
     },
     "72039189774589": {
       "product": "Spring and Summer Dog Clothes / Yellow / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD229169802BY"
     },
     "72039189807357": {
       "product": "Spring and Summer Dog Clothes / Yellow / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD229169803CX"
     },
     "72039189840125": {
       "product": "Spring and Summer Dog Clothes / Yellow / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD229169804DW"
     },
     "72039189872893": {
       "product": "Spring and Summer Dog Clothes / Yellow / XXL",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD229169805EV"
     },
     "72039189905661": {
       "product": "Spring and Summer Dog Clothes / Khaki / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD229169806FU"
     },
     "72039189938429": {
       "product": "Spring and Summer Dog Clothes / Khaki / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD229169807GT"
     },
     "72039189971197": {
       "product": "Spring and Summer Dog Clothes / Khaki / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD229169808HS"
     },
     "72039190003965": {
       "product": "Spring and Summer Dog Clothes / Khaki / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD229169809IR"
     },
     "72039190036733": {
       "product": "Spring and Summer Dog Clothes / Khaki / XXL",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD229169810JQ"
     },
     "72039190069501": {
       "product": "Spring and Summer Dog Clothes / Khaki / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD229169811KP"
     },
     "72039190102269": {
       "product": "Spring and Summer Dog Clothes / Yellow / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD229169812LO"
     },
     "72039184826621": {
       "product": "2-Inch Tactical Heavy-Duty Nylon Large Dog Collar / Brown / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJPC245579601AZ"
     },
     "72039184859389": {
       "product": "2-Inch Tactical Heavy-Duty Nylon Large Dog Collar / Brown / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJPC245579602BY"
     },
     "72039181680893": {
       "product": "Leopard Print PU Dog Shoes / Gold / Size 1",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207201AZ"
     },
     "72039181713661": {
       "product": "Leopard Print PU Dog Shoes / Gold / Size 2",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207202BY"
     },
     "72039181746429": {
       "product": "Leopard Print PU Dog Shoes / Gold / Size 3",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207203CX"
     },
     "72039181779197": {
       "product": "Leopard Print PU Dog Shoes / Gold / Size 4",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207204DW"
     },
     "72039181811965": {
       "product": "Leopard Print PU Dog Shoes / Gold / Size 5",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207205EV"
     },
     "72039181844733": {
       "product": "Leopard Print PU Dog Shoes / Red / Size 1",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207206FU"
     },
     "72039181877501": {
       "product": "Leopard Print PU Dog Shoes / Red / Size 2",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207207GT"
     },
     "72039181910269": {
       "product": "Leopard Print PU Dog Shoes / Red / Size 3",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207208HS"
     },
     "72039181943037": {
       "product": "Leopard Print PU Dog Shoes / Red / Size 4",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207209IR"
     },
     "72039181975805": {
       "product": "Leopard Print PU Dog Shoes / Red / Size 5",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207210JQ"
     },
     "72039182008573": {
       "product": "Leopard Print PU Dog Shoes / Pink / Size 1",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207211KP"
     },
     "72039182041341": {
       "product": "Leopard Print PU Dog Shoes / Pink / Size 2",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207212LO"
     },
     "72039182074109": {
       "product": "Leopard Print PU Dog Shoes / Pink / Size 3",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207213MN"
     },
     "72039182106877": {
       "product": "Leopard Print PU Dog Shoes / Pink / Size 4",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207214NM"
     },
     "72039182139645": {
       "product": "Leopard Print PU Dog Shoes / Pink / Size 5",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD149207215OL"
     },
     "72038932513021": {
       "product": "50-Inch Stainless Steel Dog Grooming Bath Tub / Silver",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT244964501AZ"
     },
     "72038932316413": {
       "product": "46-Inch Wooden Indoor/Outdoor Large Dog House / Gold Matte Black",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU28395550001"
     },
     "72038927892733": {
       "product": "61-Inch Stainless Steel Dog Grooming Bath Tub, Left-Side / Silver",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT244968901AZ"
     },
     "72038924222717": {
       "product": "PawHut Natural Dog Bed Ramp / Natural",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT231692501AZ"
     },
     "72038409961725": {
       "product": "Wooden Indoor/Outdoor Large Dog House / Natural",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU28395570001"
     },
     "72038409928957": {
       "product": "70.8-Inch Double Dog Crate Furniture / White and Brown",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU27788590001"
     },
     "72038409797885": {
       "product": "9.8x9.8x6 ft Outdoor Dog Kennel / Silver",
       "vid": "",
-      "sku": ""
+      "sku": "CJFT287253001AZ"
     },
     "72038408683773": {
       "product": "20x15x8 ft Heavy-Duty Outdoor Dog Kennel / Silver",
       "vid": "",
-      "sku": ""
+      "sku": "CJHC286972201AZ"
     },
     "72038408651005": {
       "product": "PawHut White Pet Ramp / White Gray",
       "vid": "",
-      "sku": ""
+      "sku": "CJFT271339401AZ"
     },
     "72038408454397": {
       "product": "Elevated Linen Dog Sofa Bed for Large Dogs / Green",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU28395310001"
     },
     "72038408388861": {
       "product": "Aosom Off-Road Dog Bike Trailer / Red",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT225302501AZ"
     },
     "72038407274749": {
       "product": "36-Inch Foldable Dog Grooming Table / 36 Inch",
       "vid": "",
-      "sku": ""
+      "sku": "CJSP227398001AZ"
     },
     "72038407241981": {
       "product": "Large 46-Inch Dog and Cat Grooming Table / Blue",
       "vid": "",
-      "sku": ""
+      "sku": "CJFT226366201AZ"
     },
     "72038407209213": {
       "product": "Aosom 2-in-1 Pet Bike Trailer and Stroller / White",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT225292701AZ"
     },
     "72038407176445": {
       "product": "PawHut Brown Dog Bed Ramp / Brown",
       "vid": "",
-      "sku": ""
+      "sku": "CJDS231737201AZ"
     },
     "72038405308669": {
       "product": "Handheld Pet Bathing Sprayer / Rose Gold",
       "vid": "",
-      "sku": ""
+      "sku": "CJSP232489701AZ"
     },
     "72038400065789": {
       "product": "36-Inch Professional Dog Grooming Table / 36 inches",
       "vid": "",
-      "sku": ""
+      "sku": "CJSP225889301AZ"
     },
     "72020851917053": {
       "product": "LED Poop Bag Dispenser / Pink Gray / With bags",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD222274201AZ"
     },
     "72020851949821": {
       "product": "LED Poop Bag Dispenser / Pink Gray / Without bags",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD222274202BY"
     },
     "72020851982589": {
       "product": "LED Poop Bag Dispenser / Blue Gray / With bags",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD222274203CX"
     },
     "72020852015357": {
       "product": "LED Poop Bag Dispenser / Blue Gray / Without bags",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD222274204DW"
     },
     "72020852048125": {
       "product": "LED Poop Bag Dispenser / Gray / With bags",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD222274205EV"
     },
     "72020852080893": {
       "product": "LED Poop Bag Dispenser / Gray / Without bags",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD222274206FU"
     },
     "72020852113661": {
       "product": "LED Poop Bag Dispenser / Green Gray / With bags",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD222274207GT"
     },
     "72020852146429": {
       "product": "LED Poop Bag Dispenser / Green Gray / Without bags",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD222274208HS"
     },
     "72020852179197": {
       "product": "LED Poop Bag Dispenser / Gray Black / With bags",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD222274209IR"
     },
     "72020852211965": {
       "product": "LED Poop Bag Dispenser / Gray Black / Without bags",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD222274210JQ"
     },
     "72020847591677": {
       "product": "Hiphoppet Rhinestone Chain Collar / Gold / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJPN245797701AZ"
     },
     "72020847624445": {
       "product": "Hiphoppet Rhinestone Chain Collar / Gold / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJPN245797702BY"
     },
     "72020847657213": {
       "product": "Hiphoppet Rhinestone Chain Collar / Gold / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJPN245797703CX"
     },
     "72020847689981": {
       "product": "Hiphoppet Rhinestone Chain Collar / Gold / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJPN245797704DW"
     },
     "72020847722749": {
       "product": "Hiphoppet Rhinestone Chain Collar / Gold / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJPN245797705EV"
     },
     "72020847755517": {
       "product": "Hiphoppet Rhinestone Chain Collar / Gold / 3XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJPN245797706FU"
     },
     "72020847788285": {
       "product": "Hiphoppet Rhinestone Chain Collar / Silver / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJPN245797707GT"
     },
     "72020847821053": {
       "product": "Hiphoppet Rhinestone Chain Collar / Silver / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJPN245797708HS"
     },
     "72020847853821": {
       "product": "Hiphoppet Rhinestone Chain Collar / Silver / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJPN245797709IR"
     },
     "72020847886589": {
       "product": "Hiphoppet Rhinestone Chain Collar / Silver / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJPN245797710JQ"
     },
     "72020847919357": {
       "product": "Hiphoppet Rhinestone Chain Collar / Silver / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJPN245797711KP"
     },
     "72020847952125": {
       "product": "Hiphoppet Rhinestone Chain Collar / Silver / 3XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJPN245797712LO"
     },
     "72020843921661": {
       "product": "Dog Shoes for Small Dogs / Black / 1",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00138-Black-No1"
     },
     "72020843954429": {
       "product": "Dog Shoes for Small Dogs / Black / 7",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00138-Black-No7"
     },
     "72020843987197": {
       "product": "Dog Shoes for Small Dogs / Black / 8",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00138-Black-No8"
     },
     "72020844019965": {
       "product": "Dog Shoes for Small Dogs / Black / 4",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00138-black-4"
     },
     "72020844052733": {
       "product": "Dog Shoes for Small Dogs / Black / 5",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00138-black-5"
     },
     "72020844085501": {
       "product": "Dog Shoes for Small Dogs / Black / 2",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00138-black-2"
     },
     "72020844118269": {
       "product": "Dog Shoes for Small Dogs / Black / 6",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00138-black-6"
     },
     "72020844151037": {
       "product": "Dog Shoes for Small Dogs / Black / 3",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGD00138-black-3"
     },
     "72020841431293": {
       "product": "2-in-1 LED Pet Nail Clippers / Green",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD226496002BY"
     },
     "72020841464061": {
       "product": "2-in-1 LED Pet Nail Clippers / Pink",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD226496003CX"
     },
     "72020841496829": {
       "product": "2-in-1 LED Pet Nail Clippers / White",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD226496004DW"
     },
     "72020841529597": {
       "product": "2-in-1 LED Pet Nail Clippers / Pink set",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD226496017QJ"
     },
     "72020841562365": {
       "product": "2-in-1 LED Pet Nail Clippers / Green set",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD226496018RI"
     },
     "72020836942077": {
       "product": "Stainless Steel Pet Grooming Brush / Grey / 1 pack",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY173967401AZ"
     },
     "72020836974845": {
       "product": "Stainless Steel Pet Grooming Brush / Pink / 1 pack",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY173967402BY"
     },
     "72020837007613": {
       "product": "Stainless Steel Pet Grooming Brush / Green / 1 pack",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY173967403CX"
     },
     "72020837040381": {
       "product": "Stainless Steel Pet Grooming Brush / Green / 2 pack",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY173967404DW"
     },
     "72020837073149": {
       "product": "Stainless Steel Pet Grooming Brush / Set / 1 pack",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY173967407GT"
     },
     "72020835565821": {
       "product": "Two-Door Dog Cage / 24 inch",
       "vid": "",
-      "sku": ""
+      "sku": "CJHC225414501AZ"
     },
     "72020835598589": {
       "product": "Two-Door Dog Cage / 30 inch",
       "vid": "",
-      "sku": ""
+      "sku": "CJHC225414502BY"
     },
     "72020835631357": {
       "product": "Two-Door Dog Cage / 36 inch",
       "vid": "",
-      "sku": ""
+      "sku": "CJHC225414503CX"
     },
     "72020835664125": {
       "product": "Two-Door Dog Cage / 42 inch",
       "vid": "",
-      "sku": ""
+      "sku": "CJHC225414504DW"
     },
     "72020835696893": {
       "product": "Two-Door Dog Cage / 48 inch",
       "vid": "",
-      "sku": ""
+      "sku": "CJHC225414505EV"
     },
     "72020833009917": {
       "product": "Dog Playpen Fence, 4 or 6 Panels / White / 4 panels",
       "vid": "",
-      "sku": ""
+      "sku": "CJPG225429101AZ"
     },
     "72020833042685": {
       "product": "Dog Playpen Fence, 4 or 6 Panels / White / 6 panels",
       "vid": "",
-      "sku": ""
+      "sku": "CJPG225429102BY"
     },
     "72020833075453": {
       "product": "Dog Playpen Fence, 4 or 6 Panels / Black / 4 panels",
       "vid": "",
-      "sku": ""
+      "sku": "CJPG225429103CX"
     },
     "72020833108221": {
       "product": "Dog Playpen Fence, 4 or 6 Panels / Black / 6 panels",
       "vid": "",
-      "sku": ""
+      "sku": "CJPG225429104DW"
     },
     "72020830028029": {
       "product": "Deshedding Glove / Black / 1 pack",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD233200837KP"
     },
     "72020830060797": {
       "product": "Deshedding Glove / Black / 2 pack",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD233200812LO"
     },
     "72020830093565": {
       "product": "Deshedding Glove / Black / 3 pack",
       "vid": "",
-      "sku": ""
+      "sku": "CJYD233200816PK"
     },
     "72020827767037": {
       "product": "Gravity Pet Feeder and Water Dispenser / Blue",
       "vid": "",
-      "sku": ""
+      "sku": "CJFT290261001AZ"
     },
     "72020827799805": {
       "product": "Gravity Pet Feeder and Water Dispenser / Pink",
       "vid": "",
-      "sku": ""
+      "sku": "CJFT290261003CX"
     },
     "72020827832573": {
       "product": "Gravity Pet Feeder and Water Dispenser / Yellow",
       "vid": "",
-      "sku": ""
+      "sku": "CJFT290261004DW"
     },
     "72020824719613": {
       "product": "Foldable Car Pet Cage and Seat Mat / Gray / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY204931401AZ"
     },
     "72020824752381": {
       "product": "Foldable Car Pet Cage and Seat Mat / Gray / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY204931402BY"
     },
     "72020821344509": {
       "product": "Cotton Rope Ball Dog Toy / Pink",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY01788-Pink"
     },
     "72020821377277": {
       "product": "Cotton Rope Ball Dog Toy / Blue",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY01788-Blue"
     },
     "72020821410045": {
       "product": "Cotton Rope Ball Dog Toy / Multicolor",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY01788-Multicolor"
     },
     "72020817641725": {
       "product": "PawHut 24-Inch Elevated Dog Cot with Canopy / Gray",
       "vid": "",
-      "sku": ""
+      "sku": "CJYL231700901AZ"
     },
     "72020813971709": {
       "product": "Pet Heating Pad with Anti-Bite Cord / Gray",
       "vid": "",
-      "sku": ""
+      "sku": "CJPM227205101AZ"
     },
     "72020811645181": {
       "product": "No-Drill Pressure-Mounted Pet Gate, 29.5–45.3 in / White",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU27913390001"
     },
     "72020809187581": {
       "product": "Wood 3-Step Pet Stairs / Black",
       "vid": "",
-      "sku": ""
+      "sku": "CJYL28016510001"
     },
     "72020579844349": {
       "product": "Cooling Ice Silk Pet Pad / Blue / 50x40cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Blue-50x40cm"
     },
     "72020579877117": {
       "product": "Cooling Ice Silk Pet Pad / Blue / 150x100cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Blue-150x100cm"
     },
     "72020579909885": {
       "product": "Cooling Ice Silk Pet Pad / Brown / 150x100cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Brown-150x100cm"
     },
     "72020579942653": {
       "product": "Cooling Ice Silk Pet Pad / Pink / 150x100cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Pink-150x100cm"
     },
     "72020579975421": {
       "product": "Cooling Ice Silk Pet Pad / Gray / 102x70cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Gray-102X70cm"
     },
     "72020580008189": {
       "product": "Cooling Ice Silk Pet Pad / Gray / 40x30cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Gray-40x30cm"
     },
     "72020580040957": {
       "product": "Cooling Ice Silk Pet Pad / Gray / 50x40cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Gray-50x40cm"
     },
     "72020580073725": {
       "product": "Cooling Ice Silk Pet Pad / Gray / 63x50cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Gray-63x50cm"
     },
     "72020580106493": {
       "product": "Cooling Ice Silk Pet Pad / Gray / 70x56cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Gray-70x56cm"
     },
     "72020580139261": {
       "product": "Cooling Ice Silk Pet Pad / Gray / 150x100cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Gray-150x100cm"
     },
     "72020580172029": {
       "product": "Cooling Ice Silk Pet Pad / Light blue / 102x70cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Light blue-102x70cm"
     },
     "72020580204797": {
       "product": "Cooling Ice Silk Pet Pad / Light blue / 40x30cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Light blue-40x30cm"
     },
     "72020580237565": {
       "product": "Cooling Ice Silk Pet Pad / Light blue / 50x40cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Light blue-50x40cm"
     },
     "72020580270333": {
       "product": "Cooling Ice Silk Pet Pad / Light blue / 70x56cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Light blue-70x56cm"
     },
     "72020580303101": {
       "product": "Cooling Ice Silk Pet Pad / Brown / 63x50cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Brown-63x50cm"
     },
     "72020580335869": {
       "product": "Cooling Ice Silk Pet Pad / Pink / 63x50cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Pink-63x50cm"
     },
     "72020580368637": {
       "product": "Cooling Ice Silk Pet Pad / Blue set / 50x40cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Blue set-50x40cm"
     },
     "72020580401405": {
       "product": "Cooling Ice Silk Pet Pad / Blue set / 63x50cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Blue set-63x50cm"
     },
     "72020580434173": {
       "product": "Cooling Ice Silk Pet Pad / Blue set / 70x56cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Blue set-70x56cm"
     },
     "72020580466941": {
       "product": "Cooling Ice Silk Pet Pad / Blue set / 102x70cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Blue set-102x70cm"
     },
     "72020580499709": {
       "product": "Cooling Ice Silk Pet Pad / Blue set / 150x100cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Blue set-150x100cm"
     },
     "72020580532477": {
       "product": "Cooling Ice Silk Pet Pad / Pink set / 50x40cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Pink set-50x40cm"
     },
     "72020580565245": {
       "product": "Cooling Ice Silk Pet Pad / Pink set / 63x50cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Pink set-63x50cm"
     },
     "72020580598013": {
       "product": "Cooling Ice Silk Pet Pad / Pink set / 70x56cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Pink set-70x56cm"
     },
     "72020580630781": {
       "product": "Cooling Ice Silk Pet Pad / Pink set / 102x70cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Pink set-102x70cm"
     },
     "72020580663549": {
       "product": "Cooling Ice Silk Pet Pad / Pink set / 150x100cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Pink set-150x100cm"
     },
     "72020580696317": {
       "product": "Cooling Ice Silk Pet Pad / Brown set / 50x40cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Brown set-50x40cm"
     },
     "72020580729085": {
       "product": "Cooling Ice Silk Pet Pad / Brown set / 63x50cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Brown set-63x50cm"
     },
     "72020580761853": {
       "product": "Cooling Ice Silk Pet Pad / Brown set / 70x56cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Brown set-70x56cm"
     },
     "72020580794621": {
       "product": "Cooling Ice Silk Pet Pad / Brown set / 102x70cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Brown set-102x70cm"
     },
     "72020580827389": {
       "product": "Cooling Ice Silk Pet Pad / Brown set / 150x100cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Brown set-150x100cm"
     },
     "72020580860157": {
       "product": "Cooling Ice Silk Pet Pad / Gray set / 50x40cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Gray set-50x40cm"
     },
     "72020580892925": {
       "product": "Cooling Ice Silk Pet Pad / Gray set / 63x50cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Gray set-63x50cm"
     },
     "72020580925693": {
       "product": "Cooling Ice Silk Pet Pad / Gray set / 70x56cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Gray set-70x56cm"
     },
     "72020580958461": {
       "product": "Cooling Ice Silk Pet Pad / Gray set / 150x100cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Gray set-150x100cm"
     },
     "72020580991229": {
       "product": "Cooling Ice Silk Pet Pad / Light blue set / 50x40cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Light blue set-50x40cm"
     },
     "72020581023997": {
       "product": "Cooling Ice Silk Pet Pad / Light blue set / 70x56cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Light blue set-70x56cm"
     },
     "72020581056765": {
       "product": "Cooling Ice Silk Pet Pad / Blue 2pcs / 70x56cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Blue 2pcs-70X56CM"
     },
     "72020581089533": {
       "product": "Cooling Ice Silk Pet Pad / Blue 3PCS / 70x56cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Blue 3PCS-70X56CM"
     },
     "72020581122301": {
       "product": "Cooling Ice Silk Pet Pad / Blue / 63x50cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Blue-63x50cm"
     },
     "72020581155069": {
       "product": "Cooling Ice Silk Pet Pad / Brown / 102x70cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Brown-102x70cm"
     },
     "72020581187837": {
       "product": "Cooling Ice Silk Pet Pad / Pink / 40x30cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Pink-40x30cm"
     },
     "72020581220605": {
       "product": "Cooling Ice Silk Pet Pad / Blue / 102x70cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Blue-102x70cm"
     },
     "72020581253373": {
       "product": "Cooling Ice Silk Pet Pad / Pink / 70x56cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Pink-70x56cm"
     },
     "72020581286141": {
       "product": "Cooling Ice Silk Pet Pad / Blue / 70x56cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Blue-70x56cm"
     },
     "72020581318909": {
       "product": "Cooling Ice Silk Pet Pad / Pink / 50x40cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Pink-50x40cm"
     },
     "72020581351677": {
       "product": "Cooling Ice Silk Pet Pad / Brown / 40x30cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Brown-40x30cm"
     },
     "72020581384445": {
       "product": "Cooling Ice Silk Pet Pad / Blue / 40x30cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Blue-40x30cm"
     },
     "72020581417213": {
       "product": "Cooling Ice Silk Pet Pad / Pink / 102x70cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Pink-102x70cm"
     },
     "72020581449981": {
       "product": "Cooling Ice Silk Pet Pad / Brown / 50x40cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Brown-50x40cm"
     },
     "72020581482749": {
       "product": "Cooling Ice Silk Pet Pad / Brown / 70x56cm",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY00320-Brown-70x56cm"
     },
     "72020577517821": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 1 / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239401AZ"
     },
     "72020577550589": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 1 / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239402BY"
     },
     "72020577583357": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 1 / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239403CX"
     },
     "72020577616125": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 1 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239404DW"
     },
     "72020577648893": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 1 / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239405EV"
     },
     "72020577681661": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 1 / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239406FU"
     },
     "72020577714429": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 2 / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239407GT"
     },
     "72020577747197": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 2 / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239408HS"
     },
     "72020577779965": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 2 / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239409IR"
     },
     "72020577812733": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 2 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239410JQ"
     },
     "72020577845501": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 2 / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239411KP"
     },
     "72020577878269": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 2 / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239412LO"
     },
     "72020577911037": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 3 / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239413MN"
     },
     "72020577943805": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 3 / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239414NM"
     },
     "72020577976573": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 3 / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239415OL"
     },
     "72020578009341": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 3 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239416PK"
     },
     "72020578042109": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 3 / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239417QJ"
     },
     "72020578074877": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 3 / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239418RI"
     },
     "72020578107645": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 4 / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239419SH"
     },
     "72020578140413": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 4 / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239420TG"
     },
     "72020578173181": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 4 / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239421UF"
     },
     "72020578205949": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 4 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239422VE"
     },
     "72020578238717": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 4 / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239423WD"
     },
     "72020578271485": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 4 / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239424XC"
     },
     "72020578304253": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 5 / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239425YB"
     },
     "72020578337021": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 5 / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239426ZA"
     },
     "72020578369789": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 5 / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239427AZ"
     },
     "72020578402557": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 5 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239428BY"
     },
     "72020578435325": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 5 / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239429CX"
     },
     "72020578468093": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 5 / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239430DW"
     },
     "72020578500861": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 6 / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239431EV"
     },
     "72020578533629": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 6 / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239432FU"
     },
     "72020578566397": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 6 / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239433GT"
     },
     "72020578599165": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 6 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239434HS"
     },
     "72020578631933": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 6 / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239435IR"
     },
     "72020578664701": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 6 / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239436JQ"
     },
     "72020578697469": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 7 / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239437KP"
     },
     "72020578730237": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 7 / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239438LO"
     },
     "72020578763005": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 7 / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239439MN"
     },
     "72020578795773": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 7 / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239440NM"
     },
     "72020578828541": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 7 / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239441OL"
     },
     "72020578861309": {
       "product": "Fruit Fleece Hoodie for Small Dogs / Style 7 / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD117239442PK"
     },
     "72020575944957": {
       "product": "Dog Carrier Backpack / Dark grey / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Dark grey-M"
     },
     "72020575977725": {
       "product": "Dog Carrier Backpack / Dark grey / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Dark grey-XL"
     },
     "72020576010493": {
       "product": "Dog Carrier Backpack / Orange / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Orange-L"
     },
     "72020576043261": {
       "product": "Dog Carrier Backpack / Red / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Red-M"
     },
     "72020576076029": {
       "product": "Dog Carrier Backpack / Black / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Black-M"
     },
     "72020576108797": {
       "product": "Dog Carrier Backpack / Orange / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Orange-XL"
     },
     "72020576141565": {
       "product": "Dog Carrier Backpack / Dark grey / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Dark grey-L"
     },
     "72020576174333": {
       "product": "Dog Carrier Backpack / Grey / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Grey-XL"
     },
     "72020576207101": {
       "product": "Dog Carrier Backpack / Grey / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Grey-M"
     },
     "72020576239869": {
       "product": "Dog Carrier Backpack / Blue / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Blue-L"
     },
     "72020576272637": {
       "product": "Dog Carrier Backpack / Black / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Black-S"
     },
     "72020576305405": {
       "product": "Dog Carrier Backpack / Blue / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Blue-S"
     },
     "72020576338173": {
       "product": "Dog Carrier Backpack / Black / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Black-L"
     },
     "72020576370941": {
       "product": "Dog Carrier Backpack / Blue / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Blue-M"
     },
     "72020576403709": {
       "product": "Dog Carrier Backpack / Grey / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Grey-L"
     },
     "72020576436477": {
       "product": "Dog Carrier Backpack / Black / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Black-XL"
     },
     "72020576469245": {
       "product": "Dog Carrier Backpack / Red / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Red-S"
     },
     "72020576502013": {
       "product": "Dog Carrier Backpack / Red / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Red-L"
     },
     "72020576534781": {
       "product": "Dog Carrier Backpack / Grey / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Grey-S"
     },
     "72020576567549": {
       "product": "Dog Carrier Backpack / Blue / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Blue-XL"
     },
     "72020576600317": {
       "product": "Dog Carrier Backpack / Red / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02426-Red-XL"
     },
     "72020574961917": {
       "product": "Padded Dog Jacket with Harness Strap / Blue / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726801AZ"
     },
     "72020574994685": {
       "product": "Padded Dog Jacket with Harness Strap / Blue / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726802BY"
     },
     "72020575027453": {
       "product": "Padded Dog Jacket with Harness Strap / Blue / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726803CX"
     },
     "72020575060221": {
       "product": "Padded Dog Jacket with Harness Strap / Blue / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726804DW"
     },
     "72020575092989": {
       "product": "Padded Dog Jacket with Harness Strap / Blue / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726805EV"
     },
     "72020575125757": {
       "product": "Padded Dog Jacket with Harness Strap / Blue / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726806FU"
     },
     "72020575158525": {
       "product": "Padded Dog Jacket with Harness Strap / Green / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726807GT"
     },
     "72020575191293": {
       "product": "Padded Dog Jacket with Harness Strap / Green / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726808HS"
     },
     "72020575224061": {
       "product": "Padded Dog Jacket with Harness Strap / Green / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726809IR"
     },
     "72020575256829": {
       "product": "Padded Dog Jacket with Harness Strap / Green / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726810JQ"
     },
     "72020575289597": {
       "product": "Padded Dog Jacket with Harness Strap / Green / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726811KP"
     },
     "72020575322365": {
       "product": "Padded Dog Jacket with Harness Strap / Green / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726812LO"
     },
     "72020575355133": {
       "product": "Padded Dog Jacket with Harness Strap / Red / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726813MN"
     },
     "72020575387901": {
       "product": "Padded Dog Jacket with Harness Strap / Red / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726814NM"
     },
     "72020575420669": {
       "product": "Padded Dog Jacket with Harness Strap / Red / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726815OL"
     },
     "72020575453437": {
       "product": "Padded Dog Jacket with Harness Strap / Red / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726816PK"
     },
     "72020575486205": {
       "product": "Padded Dog Jacket with Harness Strap / Red / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726817QJ"
     },
     "72020575518973": {
       "product": "Padded Dog Jacket with Harness Strap / Red / 2XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJGD215726818RI"
     },
     "72020573716733": {
       "product": "Reflective AirTag Pet Collar / Red",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744101AZ"
     },
     "72020573749501": {
       "product": "Reflective AirTag Pet Collar / Yellow",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744102BY"
     },
     "72020573782269": {
       "product": "Reflective AirTag Pet Collar / Purple",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744103CX"
     },
     "72020573815037": {
       "product": "Reflective AirTag Pet Collar / Black",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744104DW"
     },
     "72020573847805": {
       "product": "Reflective AirTag Pet Collar / Pink",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744105EV"
     },
     "72020573880573": {
       "product": "Reflective AirTag Pet Collar / Orange",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744106FU"
     },
     "72020573913341": {
       "product": "Reflective AirTag Pet Collar / Sky Blue",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744107GT"
     },
     "72020573946109": {
       "product": "Reflective AirTag Pet Collar / Black set",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744108HS"
     },
     "72020573978877": {
       "product": "Reflective AirTag Pet Collar / AK28 white with keychain",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744109IR"
     },
     "72020574011645": {
       "product": "Reflective AirTag Pet Collar / Black set1",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744110JQ"
     },
     "72020574044413": {
       "product": "Reflective AirTag Pet Collar / Orange set1",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744111KP"
     },
     "72020574077181": {
       "product": "Reflective AirTag Pet Collar / Pink set1",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744112LO"
     },
     "72020574109949": {
       "product": "Reflective AirTag Pet Collar / Purple set1",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744113MN"
     },
     "72020574142717": {
       "product": "Reflective AirTag Pet Collar / Red set1",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744114NM"
     },
     "72020574175485": {
       "product": "Reflective AirTag Pet Collar / Sky Blue set1",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744115OL"
     },
     "72020574208253": {
       "product": "Reflective AirTag Pet Collar / Yellow set1",
       "vid": "",
-      "sku": ""
+      "sku": "CJGX159744116PK"
     },
     "72020573192445": {
       "product": "Camo Nylon Dog Harness and Leash Set / Camouflage / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125001AZ"
     },
     "72020573225213": {
       "product": "Camo Nylon Dog Harness and Leash Set / Camouflage / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125002BY"
     },
     "72020573257981": {
       "product": "Camo Nylon Dog Harness and Leash Set / Camouflage / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125003CX"
     },
     "72020573290749": {
       "product": "Camo Nylon Dog Harness and Leash Set / Camouflage / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125004DW"
     },
     "72020573323517": {
       "product": "Camo Nylon Dog Harness and Leash Set / Black / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125005EV"
     },
     "72020573356285": {
       "product": "Camo Nylon Dog Harness and Leash Set / Black / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125006FU"
     },
     "72020573389053": {
       "product": "Camo Nylon Dog Harness and Leash Set / Black / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125007GT"
     },
     "72020573421821": {
       "product": "Camo Nylon Dog Harness and Leash Set / Black / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125008HS"
     },
     "72020573454589": {
       "product": "Camo Nylon Dog Harness and Leash Set / Brown / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125009IR"
     },
     "72020573487357": {
       "product": "Camo Nylon Dog Harness and Leash Set / Brown / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125010JQ"
     },
     "72020573520125": {
       "product": "Camo Nylon Dog Harness and Leash Set / Brown / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125011KP"
     },
     "72020573552893": {
       "product": "Camo Nylon Dog Harness and Leash Set / Brown / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125012LO"
     },
     "72020573585661": {
       "product": "Camo Nylon Dog Harness and Leash Set / Dark green / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125013MN"
     },
     "72020573618429": {
       "product": "Camo Nylon Dog Harness and Leash Set / Dark green / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125014NM"
     },
     "72020573651197": {
       "product": "Camo Nylon Dog Harness and Leash Set / Dark green / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125015OL"
     },
     "72020573683965": {
       "product": "Camo Nylon Dog Harness and Leash Set / Dark green / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJPH216125016PK"
     },
     "72020566343933": {
       "product": "Nylon Pet Collar / Black / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02126-Black-M"
     },
     "72020566376701": {
       "product": "Nylon Pet Collar / Red / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02126-Red-S"
     },
     "72020566409469": {
       "product": "Nylon Pet Collar / Orange / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02126-Orange-L"
     },
     "72020566442237": {
       "product": "Nylon Pet Collar / Green / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02126-Green-XS"
     },
     "72020566475005": {
       "product": "Nylon Pet Collar / Black / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02126-Black-S"
     },
     "72020566507773": {
       "product": "Nylon Pet Collar / Orange / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02126-Orange-S"
     },
     "72020566540541": {
       "product": "Nylon Pet Collar / Green / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02126-Green-L"
     },
     "72020566573309": {
       "product": "Nylon Pet Collar / Pink / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02126-Pink-XS"
     },
     "72020566606077": {
       "product": "Nylon Pet Collar / Black / XS",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGY02126-Black-XS"
     },
     "72020559528189": {
       "product": "Round Faux Fur Pet Bed for Pets up to 25 lb / Brown / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJPM229642501AZ"
     },
     "72020559560957": {
       "product": "Round Faux Fur Pet Bed for Pets up to 25 lb / Brown / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJPM229642502BY"
     },
     "72020559593725": {
       "product": "Round Faux Fur Pet Bed for Pets up to 25 lb / Brown / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJPM229642503CX"
     },
     "72020559626493": {
       "product": "Round Faux Fur Pet Bed for Pets up to 25 lb / Brown / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJPM229642504DW"
     },
     "72020559659261": {
       "product": "Round Faux Fur Pet Bed for Pets up to 25 lb / Grey / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJPM229642505EV"
     },
     "72020559692029": {
       "product": "Round Faux Fur Pet Bed for Pets up to 25 lb / Grey / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJPM229642506FU"
     },
     "72020559724797": {
       "product": "Round Faux Fur Pet Bed for Pets up to 25 lb / Grey / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJPM229642507GT"
     },
     "72020559757565": {
       "product": "Round Faux Fur Pet Bed for Pets up to 25 lb / Grey / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJPM229642508HS"
     },
     "72020558610685": {
       "product": "Soft Nest Bed for Small Dogs / Light Grey / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY163631301AZ"
     },
     "72020558643453": {
       "product": "Soft Nest Bed for Small Dogs / Light Grey / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY163631302BY"
     },
     "72020558676221": {
       "product": "Soft Nest Bed for Small Dogs / Light Grey / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY163631303CX"
     },
     "72020558708989": {
       "product": "Soft Nest Bed for Small Dogs / Grey / S",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY163631304DW"
     },
     "72020558741757": {
       "product": "Soft Nest Bed for Small Dogs / Grey / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY163631305EV"
     },
     "72020558774525": {
       "product": "Soft Nest Bed for Small Dogs / Grey / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJGY163631306FU"
     },
     "72020557857021": {
       "product": "Reflective Double-Handle Dog Leash / Orange",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGX00002-Orange"
     },
     "72020557889789": {
       "product": "Reflective Double-Handle Dog Leash / Black",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGX00002-Black"
     },
     "72020557922557": {
       "product": "Reflective Double-Handle Dog Leash / Red",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGX00002-Red"
     },
     "72020557955325": {
       "product": "Reflective Double-Handle Dog Leash / Blue",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGX00002-Blue"
     },
     "72020557988093": {
       "product": "Reflective Double-Handle Dog Leash / Green",
       "vid": "",
-      "sku": ""
+      "sku": "CJJJCWGX00002-Green"
     },
     "72020557660413": {
       "product": "Adjustable Car Seat Dog Safety Belt / Blue",
       "vid": "",
-      "sku": ""
+      "sku": "CJPL245843703CX"
     },
     "72020557693181": {
       "product": "Adjustable Car Seat Dog Safety Belt / Black",
       "vid": "",
-      "sku": ""
+      "sku": "CJPL245843704DW"
     },
     "72020557725949": {
       "product": "Adjustable Car Seat Dog Safety Belt / Red",
       "vid": "",
-      "sku": ""
+      "sku": "CJPL245843705EV"
     },
     "72020550451453": {
       "product": "24-30 Inch Single-Door Dog Cage / 30 inch",
       "vid": "",
-      "sku": ""
+      "sku": "CJPN229472301AZ"
     },
     "72020550484221": {
       "product": "24-30 Inch Single-Door Dog Cage / 24 inch",
       "vid": "",
-      "sku": ""
+      "sku": "CJPN229472302BY"
     },
     "72020543865085": {
       "product": "PawHut Small Dog Sofa with Storage / Gray",
       "vid": "",
-      "sku": ""
+      "sku": "CJFT271019101AZ"
     },
     "72020543111421": {
       "product": "PawHut Small Dog Bed with Hidden Storage / Blue",
       "vid": "",
-      "sku": ""
+      "sku": "CJPB219261401AZ"
     },
     "71936869204221": {
       "product": "Dog Shade Shelter, Portable Pet Tent, Water Resistant Dog House For Shade Protection, Outdoor, Garden, Patio, Backyard, Gray / Gray",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU27460740001"
     },
     "71936868286717": {
       "product": "Outdoor Dog Kennel Large Heavy Duty Shade Dog Pen Playpen Pet Dog Run Enclosure / Gray",
       "vid": "",
-      "sku": ""
+      "sku": "CJCJ30138170001"
     },
     "71936865272061": {
       "product": "Baby Gate, 29.5\"-48.4\" Extra Wide, 30\" High, Dog Gate For Stairs Doorways And House, Easy Step Walk Thru Auto Close Child Gate Pet Security Gate With Pressure Mount Kit And Wall Mount Kit, Black / black",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU26565170001"
     },
     "71936862421245": {
       "product": "32 Soft Dog Crates Kennel, 3-Door Portable Folding Pet Carrier With Mesh Windows, Straps And Fleece Mat For Dogs, Cats, Rabbits, Meeting The Needs For Indoor, Outdoor, And Travel Use, Dark Blue / Dark Blue",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU28235550001"
     },
     "71936861044989": {
       "product": "VEVOR Dog Stair For Cars 4-step Folding Dog Steps Aluminum Loads Up To 250 Lbs / 4steps",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT234652601AZ"
     },
     "71936858620157": {
       "product": "27.2 Dog Crate Furniture With Wheels For Small Dogs, Heavy Duty Dog Kennel Indoor With 2 Doors, Wooden Pet Cage End Table, Double-Doors Sturdy Metal Dog Cage For Anxiety Dog / Brown",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU27913230001"
     },
     "71936858030333": {
       "product": "Dog Crate Furniture-Style Cages For Large Dogs Indoor Heavy Duty Super Sturdy 41 / Brown",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU28176800001"
     },
     "71936857243901": {
       "product": "61 Inch Dog Grooming Bath Tub Stainless Steel W Ramp Water Filter / Silver",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT244969001AZ"
     },
     "71936853836029": {
       "product": "Dog Bed / Navy Blue",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU31619250001"
     },
     "71936766968061": {
       "product": "Luxury Dog Bed For Small Dogs, Hidden Storage, Soft Foam Couch, Modern Pet Furniture, Gray / Gray",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU243035301AZ"
     },
     "71936764936445": {
       "product": "Dog Harness For Large Dogs, No Pull Adjustable Dog Vest Pet Harness, With 5ft Leash, Handle, Metal Rings, Buckles, Reflective Stitching 600D Oxford Fabric, For Training, Walking, And Hiking / blue",
       "vid": "",
-      "sku": ""
+      "sku": "CJFU26603930001"
     },
     "71936764281085": {
       "product": "VEVOR Dog Booster Car Seat Pet Car Seat For Small Dog Up To 25lbs Black / Black",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT234000101AZ"
     },
     "71936763560189": {
       "product": "VEVOR Dog Playpen, 8 Panels Foldable Metal Dog Exercise Pen With Top Cover And Bottom Pad, 24in H Pet Fence Puppy Crate Kennel, Indoor Outdoor Dog Pen For Small Medium Pets, For Camping, Yard / Black",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT223426601AZ"
     },
     "71936761463037": {
       "product": "Home Pet Dog Wave Ramp Stairs / Minor Third Order / Domestic Model",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT170188002BY"
     },
     "71936760414461": {
       "product": "Dog Harness For Large Dogs No Pull Tactical Dog Harness Adjustable Pet Vest / Khaki",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT245772001AZ"
     },
     "71936756515069": {
       "product": "Ceramic Cat Bowl Cat Bowl Cat Food Bowl Neck Guard Oblique Mouth Dog Bowl Pet Bowl / Black and White",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT210530102BY"
     },
     "71936756547837": {
       "product": "Ceramic Cat Bowl Cat Bowl Cat Food Bowl Neck Guard Oblique Mouth Dog Bowl Pet Bowl / Pink and Blue",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT210530101AZ"
     },
     "71936748355837": {
       "product": "Ihrtrade Tactical Dog Harness Molle System Vest Adjustable Military / Black / L",
       "vid": "",
-      "sku": ""
+      "sku": "CJCC128569903CX"
     },
     "71936748388605": {
       "product": "Ihrtrade Tactical Dog Harness Molle System Vest Adjustable Military / Black / M",
       "vid": "",
-      "sku": ""
+      "sku": "CJCC128569902BY"
     },
     "71936748421373": {
       "product": "Ihrtrade Tactical Dog Harness Molle System Vest Adjustable Military / Black / XL",
       "vid": "",
-      "sku": ""
+      "sku": "CJCC128569904DW"
     },
     "71936728269053": {
       "product": "Dog Portable Water Bottle Foldable Pet Water Dispenser Pet Products / White / 350ml",
       "vid": "",
-      "sku": ""
+      "sku": "CJHS170413403CX"
     },
     "71936728301821": {
       "product": "Dog Portable Water Bottle Foldable Pet Water Dispenser Pet Products / White / 550ml",
       "vid": "",
-      "sku": ""
+      "sku": "CJHS170413404DW"
     },
     "71936461471997": {
       "product": "Portable Lightweight Dog Pooper Scooper With Built-in Poop Bag Dispenser Eight-claw Shovel For Pet Toilet Picker Pet Products / Blue",
       "vid": "",
-      "sku": ""
+      "sku": "CJJT170504001AZ"
     },
     "71930183647485": {
       "product": "Dog Ramp For Car 65inchX17.2inch Large Folding Pet Stair Ramps For Truck, SUV, With Non-Slip Surface, Up To 250LBS, Outdoor Dog Car Ramp For Medium & Large Dogs, Portable Pet Steps / Black",
       "vid": "",
-      "sku": ""
+      "sku": "CJFT282672801AZ"
     }
   }
 }

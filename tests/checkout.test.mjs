@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { makeD1, makeCtx } from "./helpers/d1.mjs";
 import { verifyStripeSignature, buildSessionParams, formEncode } from "../functions/lib/stripe.js";
 import { priceCart, SHIPPING } from "../functions/lib/pricing.js";
-import { VARIANTS } from "../functions/lib/catalog-data.js";
+import { VARIANTS, CJ_MAP } from "../functions/lib/catalog-data.js";
 import { buildPayLink, paymentInstructions, enabledMethods, cleanHandle, MANUAL_LINK_METHODS } from "../functions/lib/payments.js";
 import { handleCreateOrder, handleConfirmation, handleStripeWebhook, lookupPublicStatus, handleCheckoutConfig } from "../functions/lib/orders.js";
 import { handleAdmin } from "../functions/api/admin/[[path]].js";
@@ -335,9 +335,28 @@ test("CJ live with an unmapped item fails safely (no network order call)", async
   const env = baseEnv({ CJ_API_KEY: "k", CJ_DRY_RUN: "false" });
   const { data } = await place(env, "bank");
   await env.DB.prepare("UPDATE orders SET status = 'paid' WHERE order_number = ?").bind(data.orderNumber).run();
+  await env.DB.prepare("UPDATE order_items SET cj_vid = NULL, cj_sku = NULL").run();
   const o = await env.DB.prepare("SELECT id FROM orders WHERE order_number = ?").bind(data.orderNumber).first();
   const r = await sendOrderToCj(env, env.DB, o.id, { fetchImpl: noFetch });
   assert.equal(r.ok, false); assert.match(r.message, /cj-variant-map/);
+});
+
+test("CJ: an order mixing CJ and non-CJ items sends only the CJ items and flags the rest", async () => {
+  const env = baseEnv({ CJ_API_KEY: "k", CJ_DRY_RUN: "false" });
+  const order = await paidMappedOrder(env);
+  const first = await env.DB.prepare("SELECT MIN(id) id FROM order_items WHERE order_id = ?").bind(order.id).first();
+  await env.DB.prepare("UPDATE order_items SET cj_vid = NULL, cj_sku = NULL WHERE id = ?").bind(first.id).run();
+  const f = cjMock();
+  const r = await sendOrderToCj(env, env.DB, order.id, { fetchImpl: f, minIntervalMs: 0 });
+  assert.equal(r.ok, true); assert.equal(r.unmapped, 1);
+  assert.equal(JSON.parse(f.calls.find((c) => c.url.includes("createOrderV2")).init.body).products.length, 1);
+  const ev = (await env.DB.prepare("SELECT type FROM order_events WHERE order_id = ?").bind(order.id).all()).results.map((x) => x.type);
+  assert.ok(ev.includes("non_cj_items"));
+});
+
+test("catalog: CJ SKUs copied from Shopify are in the server catalog", () => {
+  assert.ok(Object.keys(CJ_MAP).length > 400);
+  assert.ok(Object.values(CJ_MAP).every((m) => /^CJ[A-Z0-9]/i.test(m.sku || "") || m.vid));
 });
 
 /* ---------------- alerts ---------------- */

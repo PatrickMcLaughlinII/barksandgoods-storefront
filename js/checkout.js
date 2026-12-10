@@ -11,7 +11,7 @@
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const money = (n) => Shop.formatMoney(n);
   const STATES = "AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY PR VI GU".split(" ");
-  const ICONS = { stripe: "&#128179;", venmo: "V", cashapp: "$", paypal: "P", bank: "&#127974;" };
+  const ICONS = {}; // e.g. { stripe: "&#128179;" } to show a small icon before a label
 
   const params = new URLSearchParams(location.search);
   const buy = params.get("buy"); // "variantId:qty" from a Buy Now button

@@ -167,7 +167,9 @@ export async function sendOrderToCj(env, db, orderId, opts = {}) {
       await addEvent(db, orderId, "cj_dry_run", "CJ dry run: nothing was sent to CJ" + (env.CJ_API_KEY ? " (CJ_DRY_RUN=true)." : " (no CJ_API_KEY)."), { payload: redactPayload(payload), problems });
       return { ok: true, dryRun: true, payload: redactPayload(payload), problems };
     }
-    if (problems.length) return await fail(problems.join(" "), { problems });
+    // Items that aren't CJ products (for example treats from another supplier) are NOT sent; you fulfill those yourself.
+    const unmapped = problems.filter((x) => x.startsWith("No CJ variant id"));
+    if (!payload.products.length) return await fail(problems.join(" "), { problems });
     const client = opts.client || new CjClient({ apiKey: env.CJ_API_KEY, db, fetchImpl, minIntervalMs: opts.minIntervalMs ?? 1100 });
     // Already there from an earlier attempt whose answer got lost? Then just record it.
     const existing = await client.findOrder(order.order_number);
@@ -186,7 +188,12 @@ export async function sendOrderToCj(env, db, orderId, opts = {}) {
     await db.prepare("UPDATE orders SET cj_status = 'created', cj_order_id = ?, cj_last_error = NULL, cj_updated_at = ?, status = CASE WHEN status = 'paid' THEN 'sent_to_supplier' ELSE status END, updated_at = ? WHERE id = ?")
       .bind(String(cjOrderId), nowIso(), nowIso(), orderId).run();
     await addEvent(db, orderId, "cj_created", existing ? "Found existing CJ order " + cjOrderId : "Created CJ order " + cjOrderId + (autoPay ? " (paid from CJ balance)" : " (pay for it in your CJ dashboard)"), { cjOrderId, payType: payload.payType, logisticName: payload.logisticName });
-    return { ok: true, cjOrderId: String(cjOrderId) };
+    if (unmapped.length) {
+      const msg = unmapped.length + " item(s) in this order are not CJ products and were NOT sent to CJ. Fulfill them yourself: " + unmapped.join(" ");
+      await addEvent(db, orderId, "non_cj_items", msg);
+      await notifyOrder(env, db, orderId, "cj_failed", { fetchImpl, baseUrl: opts.baseUrl, extra: { error: msg } });
+    }
+    return { ok: true, cjOrderId: String(cjOrderId), unmapped: unmapped.length };
   } catch (e) {
     return await fail((e && e.message) || "CJ error");
   }

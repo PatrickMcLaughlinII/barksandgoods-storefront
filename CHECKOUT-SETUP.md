@@ -100,7 +100,7 @@ They're never in a public file. They only appear on the thank-you page of someon
 ## Step 6: CJ Dropshipping
 
 1. CJ dashboard → **Authorization** (or **My CJ** → **API**) → **Generate API key**. Put it in `CJ_API_KEY`.
-2. **Map your products.** CJ needs its own variant ID for every item. Open `data/cj-variant-map.json`. Each site variant has a row; fill in `"vid"` (CJ variant ID) or `"sku"` (CJ variant SKU, starts with CJ).
+2. **Map your products.** CJ needs its own variant ID or SKU for every item. **Already done for 481 of your 614 variants:** their CJ SKUs were copied (read-only) from your Shopify variants, where the CJ app put them. The other 133 (SKUs like BWV-..., for example the made-in-USA treats) aren't CJ products. If an order has some of those, the CJ items still go to CJ and you get an alert to ship the rest yourself. Open `data/cj-variant-map.json`. Each site variant has a row; fill in `"vid"` (CJ variant ID) or `"sku"` (CJ variant SKU, starts with CJ).
    - Where to find them: the CJ product page → Variants, or in Shopify admin → Products → the product → the variant's SKU field. The CJ app puts the CJ SKU there. Only read it; don't change anything in Shopify.
    - Shortcut commands (in the project folder):
      `node tools/cj-variant-map.mjs missing` lists what's missing.
@@ -111,7 +111,7 @@ They're never in a public file. They only appear on the thank-you page of someon
    - `CJ_DRY_RUN=true`: nothing goes to CJ. The would-be order is written to the order history so you can check it.
    - `CJ_AUTO_PAY=false` (recommended): CJ orders are created but wait for you to pay them in the CJ dashboard (My CJ → Orders → Awaiting payment).
    - `SEND_UNPAID_TO_CJ=false` (recommended): Venmo, Cash App, PayPal and bank orders go to CJ only after you click Mark paid. **If you set it to true,** CJ gets the order before you know you were paid. If the customer never pays, you could ship (and pay CJ for) an order nobody paid for.
-4. If an item has no CJ ID, that order is **not** sent. You get a "CJ order failed" alert, and the order shows the problem in admin. Fix the mapping, then click **Retry CJ**. Retrying never creates a second CJ order: the site first asks CJ whether that order number already exists.
+4. If NO item in an order has a CJ ID, that order is **not** sent. You get a "CJ order failed" alert, and the order shows the problem in admin. Fix the mapping, then click **Retry CJ**. Retrying never creates a second CJ order: the site first asks CJ whether that order number already exists.
 5. **Tracking:** click **Sync tracking** in admin. Later, a scheduled job can call `POST /api/sync-tracking` with the admin token every few hours (for example a free cron service or a small Cloudflare Worker with a Cron Trigger).
 
 ## Step 7: Order alerts (email and webhook)
@@ -175,7 +175,7 @@ Put the printed `database_id` in `wrangler.toml`. The **order log** is the datab
 
 - **Live Stripe keys:** test keys first, then live keys after Stripe verifies your business.
 - **Your handles and bank details:** placeholders until you fill them in.
-- **CJ product mapping:** see step 6. Orders with unmapped items are held, not sent.
+- **CJ product mapping:** 481 of 614 variants are mapped (step 6). Non-CJ items have to be shipped by you.
 - **Sales tax:** none is added. Get a Texas sales tax permit (Texas Comptroller), and we can add tax (for example Stripe Tax, or a fixed Texas rate).
 - **Customer emails:** customers see everything on the thank-you and order-status pages, but they don't get receipt or shipping emails yet. Resend can do this once your domain is on Cloudflare.
 - **Refunds:** Stripe refunds happen in the Stripe dashboard. Venmo, Cash App, PayPal and bank refunds happen in those apps. Admin doesn't do refunds.
