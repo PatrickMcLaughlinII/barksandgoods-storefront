@@ -466,6 +466,9 @@
   if (CONFIG.checkoutMode === "custom") {
     // Custom checkout: say "Checkout Securely" instead of "on Shopify".
     $("#checkoutBtn").innerHTML = '<svg aria-hidden="true"><use href="#icon-lock"/></svg> Checkout Securely';
+    // Our checkout doesn't add sales tax, so tell shoppers before they click buy.
+    const taxNote = $("#cartTaxNote");
+    if (taxNote) taxNote.textContent = "Shipping is calculated at checkout. Sales tax isn't charged at checkout. Any applicable taxes are paid when you receive your order.";
   }
   $("#checkoutBtn").addEventListener("click", async (e) => {
     const btn = e.currentTarget;

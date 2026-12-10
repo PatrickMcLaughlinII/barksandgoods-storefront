@@ -84,6 +84,7 @@
       "<li>We pass your order to our warehouse to pack and ship.</li><li>You can check the status and tracking any time on the <a href=\"order-status.html?order=" + encodeURIComponent(d.orderNumber) + "\">order status page</a> with your order number and email.</li></ol></section>" +
       '<section class="co-card"><h2>Your order</h2><ul>' + items + "</ul>" +
       '<div class="co-totals"><div><span>Subtotal</span><span>$' + esc(d.subtotal) + "</span></div><div><span>Shipping</span><span>$" + esc(d.shipping) + '</span></div><div class="co-grand"><span>Total</span><span>$' + esc(d.total) + "</span></div></div>" +
+      '<p class="co-taxnote"><span class="co-taxnote__i" aria-hidden="true">i</span><span>Sales tax isn&rsquo;t charged at checkout. Any applicable taxes are paid when you receive your order.</span></p>' +
       '<p class="co-small">Confirmation for ' + esc(d.email) + ". Save this page's link: it shows your payment details again.</p></section>";
     if (d.status === "pending_payment" && polls < 10) { polls++; setTimeout(load, 4000); }
   }

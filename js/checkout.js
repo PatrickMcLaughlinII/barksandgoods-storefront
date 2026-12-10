@@ -47,7 +47,8 @@
     $("#coTotals").innerHTML = "<div><span>Subtotal</span><span>" + money(s) + "</span></div>" +
       "<div><span>Shipping</span><span>" + (sh === 0 ? "Free" : money(sh)) + "</span></div>" +
       '<div class="co-grand"><span>Total</span><span>' + money(s + sh) + "</span></div>" +
-      '<p class="co-small">Prices are confirmed by our server when you place the order. Sales tax is not added at this time.</p>';
+      '<p class="co-taxnote"><span class="co-taxnote__i" aria-hidden="true">i</span><span>Sales tax isn&rsquo;t charged at checkout. Any applicable taxes are paid when you receive your order.</span></p>' +
+      '<p class="co-small">Prices are confirmed by our server when you place the order.</p>';
   }
 
   function renderShipping() {
