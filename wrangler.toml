@@ -17,3 +17,4 @@ CJ_DRY_RUN = "false"          # false = paid orders are really created in CJ
 CJ_AUTO_PAY = "false"         # false = CJ orders wait for you to pay them in the CJ dashboard
 SEND_UNPAID_TO_CJ = "false"   # false = Venmo/Cash App/PayPal/bank orders go to CJ only after you click "Mark paid"
 ALERT_EMAIL_TO = "pmclaughlin729@gmail.com"
+PAYMENT_METHODS = "venmo,bank"   # custom checkout shows only Venmo and bank transfer for now

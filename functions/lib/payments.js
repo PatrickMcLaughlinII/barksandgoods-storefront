@@ -112,7 +112,7 @@ export function paymentInstructions(order, env = {}) {
       bankName: v("BANK_NAME", "YOUR BANK NAME"),
       routingNumber: v("BANK_ROUTING_NUMBER", "000000000"),
       accountNumber: v("BANK_ACCOUNT_NUMBER", "0000000000"),
-      accountType: v("BANK_ACCOUNT_TYPE", "Checking"),
+      accountType: String(env.BANK_ACCOUNT_TYPE || "").trim(),   // left out of the instructions when not set
       configured: !!(env.BANK_ACCOUNT_NAME && env.BANK_ROUTING_NUMBER && env.BANK_ACCOUNT_NUMBER),
     };
   }

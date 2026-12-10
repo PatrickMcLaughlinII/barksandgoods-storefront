@@ -129,6 +129,9 @@ test("bank details come only from env, inside paymentInstructions", () => {
   const p = paymentInstructions(order, { BANK_ACCOUNT_NAME: "Barks and Goods LLC", BANK_NAME: "Test Bank", BANK_ROUTING_NUMBER: "111000025", BANK_ACCOUNT_NUMBER: "123456789", BANK_ACCOUNT_TYPE: "Checking" });
   assert.equal(p.routingNumber, "111000025"); assert.equal(p.reference, "BG-10001"); assert.equal(p.amount, "12.34"); assert.equal(p.configured, true);
   assert.equal(paymentInstructions(order, {}).configured, false);
+  assert.equal(p.accountType, "Checking");
+  assert.equal(paymentInstructions(order, { BANK_ACCOUNT_NAME: "A", BANK_ROUTING_NUMBER: "1", BANK_ACCOUNT_NUMBER: "2" }).accountType, "");
+  assert.match(paymentInstructions(order, { BANK_ACCOUNT_TYPE: "Savings" }).accountType, /^Savings$/);
 });
 
 /* ---------------- orders, confirmation, order-status ---------------- */

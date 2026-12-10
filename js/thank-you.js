@@ -59,7 +59,7 @@
       (p.configured ? "" : '<div class="co-msg co-msg--warn">Store setup not finished: these bank details are placeholders. Please contact us before sending money.</div>') +
       "<p>Send the total from your bank's app or website (ACH transfer or Zelle-style bank transfer). Use your order number as the reference or memo so we can match it.</p>" +
       '<table class="co-bank">' + row("Amount", "$" + p.amount, true) + row("Reference / memo", p.reference, true) + row("Account name", p.accountName, true) +
-      row("Bank", p.bankName) + row("Routing number", p.routingNumber, true) + row("Account number", p.accountNumber, true) + row("Account type", p.accountType) + "</table>" +
+      row("Bank", p.bankName) + row("Routing number", p.routingNumber, true) + row("Account number", p.accountNumber, true) + (p.accountType ? row("Account type", p.accountType) : "") + "</table>" +
       '<p class="co-small">Transfers usually take 1 to 3 business days. We ship once the money arrives.</p></section>';
   }
 
