@@ -38,6 +38,8 @@ body {
   font: 400 16px/1.6 var(--sans); -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
+/* Stop the scrolling ticker rows from widening the page (phones were zooming out). */
+html, body { overflow-x: clip; }
 body.is-locked { overflow: hidden; }
 img { max-width: 100%; display: block; }
 a { color: inherit; }
