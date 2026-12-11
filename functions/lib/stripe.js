@@ -36,7 +36,7 @@ export function buildSessionParams({ order, lines, baseUrl }) {
     // Cards only (Apple Pay / Google Pay show up automatically for cards).
     // Bank payments through Stripe are intentionally NOT turned on: bank transfer is offered
     // as written instructions instead (see functions/lib/payments.js).
-    payment_method_types: ["card"],
+    allowed_payment_method_types: ["card"],   // Stripe removed payment_method_types from Checkout Sessions (2026-09-30 API)
     line_items: lineItems,
     customer_email: order.email,
     client_reference_id: order.orderNumber,
